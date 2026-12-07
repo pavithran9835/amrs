@@ -20,235 +20,16 @@
     <link rel="stylesheet" href="assets/css/vendor/spacing.css" />
     <link rel="stylesheet" href="assets/css/vendor/remixicon.css" />
     <link rel="stylesheet" href="assets/css/main.css" />
-    <style>
-      .rs-banner-overlay {
-        position: absolute;
-        top: 0;
-        left: 0;
-        width: 100%;
-        height: 100%;
-        background: linear-gradient(
-          135deg,
-          rgba(255, 255, 255, 0.15) 0%,
-          rgba(234, 85, 1, 0.1) 100%
-        );
-        pointer-events: none;
-        z-index: 1;
-      }
-
-      .rs-banner-bg-thumb {
-        position: relative;
-        filter: brightness(1.2) contrast(1.1);
-      }
-
-      .rs-banner-content {
-        position: relative;
-        z-index: 2;
-      }
-
-      /* Fixed height for service cards */
-      .rs-services-item {
-        height: 550px !important;
-        display: flex;
-        flex-direction: column;
-        border-radius: 8px;
-        overflow: hidden;
-        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
-      }
-
-      .rs-services-thumb {
-        height: 200px;
-        overflow: hidden;
-        flex-shrink: 0;
-      }
-
-      .rs-services-thumb img {
-        width: 100%;
-        height: 100%;
-        object-fit: cover;
-      }
-
-      .rs-services-content {
-        flex: 1;
-        display: flex;
-        flex-direction: column;
-        padding: 25px 20px 20px 20px;
-        background: #fff;
-      }
-
-      .rs-services-title {
-        margin-bottom: 15px;
-        flex-shrink: 0;
-        min-height: 50px;
-        display: flex;
-        align-items: center;
-      }
-
-      .rs-services-content .descrip {
-        flex: 1;
-        margin-bottom: 20px;
-        min-height: 60px;
-        display: flex;
-        align-items: flex-start;
-      }
-
-      .rs-services-btn-wrapper {
-        margin-top: auto;
-        flex-shrink: 0;
-        padding-top: 10px;
-      }
-
-      .rs-services-number {
-        display: none;
-      }
-
-      /* Header Responsive Styles */
-      .rs-header-inner {
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-        padding: 15px 0;
-      }
-
-      .rs-header-logo a {
-        text-decoration: none;
-      }
-
-      .rs-logo-text {
-        color: #ea5501;
-        font-weight: 700;
-        font-size: 28px;
-        margin: 0;
-        transition: all 0.3s ease;
-      }
-
-      .rs-logo-text:hover {
-        color: #333;
-      }
-
-      .rs-header-menu {
-        flex: 1;
-        display: flex;
-        justify-content: center;
-      }
-
-      .multipage-menu {
-        display: flex;
-        list-style: none;
-        margin: 0;
-        padding: 0;
-        gap: 40px;
-      }
-
-      .multipage-menu li a {
-        color: #333;
-        text-decoration: none;
-        font-weight: 500;
-        font-size: 16px;
-        padding: 10px 0;
-        transition: all 0.3s ease;
-        position: relative;
-      }
-
-      .multipage-menu li a:hover,
-      .multipage-menu li.active a {
-        color: #ea5501;
-      }
-
-      .multipage-menu li a::after {
-        content: "";
-        position: absolute;
-        bottom: 0;
-        left: 0;
-        width: 0;
-        height: 2px;
-        background: #ea5501;
-        transition: width 0.3s ease;
-      }
-
-      .multipage-menu li a:hover::after,
-      .multipage-menu li.active a::after {
-        width: 100%;
-      }
-
-      .rs-header-right {
-        display: flex;
-        align-items: center;
-        gap: 20px;
-      }
-
-      .rs-header-phone {
-        display: flex;
-        align-items: center;
-        gap: 8px;
-        color: #333;
-        text-decoration: none;
-        font-weight: 500;
-        transition: all 0.3s ease;
-      }
-
-      .rs-header-phone:hover {
-        color: #ea5501;
-      }
-
-      .rs-header-phone i {
-        color: #ea5501;
-        font-size: 16px;
-      }
-
-      .rs-mobile-menu-toggle {
-        display: none;
-        flex-direction: column;
-        cursor: pointer;
-        gap: 4px;
-      }
-
-      .rs-mobile-menu-toggle span {
-        width: 25px;
-        height: 3px;
-        background: #333;
-        transition: all 0.3s ease;
-      }
-
-      /* Mobile Responsive */
-      @media (max-width: 991px) {
-        .rs-header-menu {
-          display: none;
-        }
-
-        .rs-header-contact {
-          display: none;
-        }
-
-        .rs-mobile-menu-toggle {
-          display: flex;
-        }
-
-        .multipage-menu {
-          flex-direction: column;
-          gap: 20px;
-        }
-      }
-
-      @media (max-width: 768px) {
-        .rs-logo-text {
-          font-size: 24px;
-        }
-
-        .rs-header-inner {
-          padding: 12px 0;
-        }
-      }
-    </style>
   </head>
 
   <body class="rs-smoother-yes">
     <!-- preloader start -->
+    <!-- preloader start -->
     <div id="pre-load">
       <div id="loader" class="loader">
-        <div class="loader-container">
+        <div class="loader-container has-theme-light-blue">
           <div class="loader-icon">
-            <img src="assets/images/favicon.png" alt="" />
+            <img src="assets/images/favicon-light-blue.png" alt="" />
           </div>
         </div>
       </div>
@@ -265,194 +46,324 @@
 
     <!-- Header area start -->
     <header>
-      <div class="rs-header-area rs-header-one" id="header-sticky">
-        <div class="container">
-          <div class="rs-header-inner">
-            <div class="rs-header-left">
-              <div class="rs-header-logo">
-                <a href="index.html">
-                  <h3 class="rs-logo-text">AMRS</h3>
-                </a>
+      <div class="rs-header-area rs-header-four has-theme-light-blue">
+        <div class="container-fluid g-0">
+          <!-- top start -->
+          <div class="rs-header-top rs-header-top-two">
+            <div class="rs-header-info-wrapper">
+              <div class="rs-header-info-item">
+                <div class="rs-header-contact-item">
+                  <span>Email.</span>
+                  <h6>
+                    <a href="mailto:info@amrsgroup.com ">info@amrsgroup.com </a>
+                  </h6>
+                </div>
               </div>
-            </div>
-            <div class="rs-header-menu">
-              <nav id="mobile-menu" class="main-menu">
-                <ul class="multipage-menu">
-                  <li>
-                    <a href="index.html">Home</a>
-                  </li>
-                  <li class="active">
-                    <a href="about.html">About</a>
-                  </li>
-                  <li>
-                    <a href="services.html">Services</a>
-                  </li>
-                  <li>
-                    <a href="calibrations.html">Calibrations</a>
-                  </li>
-                  <li>
-                    <a href="turnkey-projects.html">Turnkey Projects</a>
-                  </li>
-                  <li>
-                    <a href="contact.html">Contact</a>
-                  </li>
-                </ul>
-              </nav>
-            </div>
-            <div class="rs-header-right">
-              <div class="rs-header-contact">
-                <a href="tel:+998765456321" class="rs-header-phone">
-                  <i class="fa-solid fa-phone"></i>
-                  <span>+998 765 456 321</span>
-                </a>
-              </div>
-              <div class="rs-header-btn d-none d-lg-block">
-                <a
-                  class="rs-btn has-theme-orange has-icon has-bg"
-                  href="contact.html"
-                >
-                  Get Quote
-                  <span class="icon-box">
-                    <svg
-                      class="icon-first"
-                      xmlns="http://www.w3.org/2000/svg"
-                      width="12"
-                      height="10"
-                      viewBox="0 0 12 10"
-                      fill="none"
-                    >
-                      <path
-                        fill-rule="evenodd"
-                        clip-rule="evenodd"
-                        d="M0 5C0 4.60551 0.319797 4.28571 0.714286 4.28571L8.98985 4.28571L5.92349 1.21936C5.64455 0.940417 5.64455 0.488155 5.92349 0.209209C6.20244 -0.0697365 6.6547 -0.0697365 6.93365 0.209209L11.2194 4.49492C11.4983 4.77387 11.4983 5.22613 11.2194 5.50508L6.93365 9.79079C6.6547 10.0697 6.20244 10.0697 5.92349 9.79079C5.64455 9.51184 5.64455 9.05958 5.92349 8.78064L8.98985 5.71429L0.714286 5.71429C0.319797 5.71429 0 5.39449 0 5Z"
-                        fill="#fff"
-                      ></path>
-                    </svg>
-                    <svg
-                      class="icon-second"
-                      xmlns="http://www.w3.org/2000/svg"
-                      width="12"
-                      height="10"
-                      viewBox="0 0 12 10"
-                      fill="none"
-                    >
-                      <path
-                        fill-rule="evenodd"
-                        clip-rule="evenodd"
-                        d="M0 5C0 4.60551 0.319797 4.28571 0.714286 4.28571L8.98985 4.28571L5.92349 1.21936C5.64455 0.940417 5.64455 0.488155 5.92349 0.209209C6.20244 -0.0697365 6.6547 -0.0697365 6.93365 0.209209L11.2194 4.49492C11.4983 4.77387 11.4983 5.22613 11.2194 5.50508L6.93365 9.79079C6.6547 10.0697 6.20244 10.0697 5.92349 9.79079C5.64455 9.51184 5.64455 9.05958 5.92349 8.78064L8.98985 5.71429L0.714286 5.71429C0.319797 5.71429 0 5.39449 0 5Z"
-                        fill="#fff"
-                      ></path>
-                    </svg>
-                  </span>
-                </a>
-              </div>
-              <div class="rs-mobile-menu-toggle d-lg-none">
-                <span></span>
-                <span></span>
-                <span></span>
+              <div class="rs-header-info-item">
+                <div class="rs-header-contact-item">
+                  <span>Call.</span>
+                  <h6><a href="tel:+919969458336">+91 996 945 8336 </a></h6>
+                </div>
               </div>
             </div>
           </div>
+          <!-- top end -->
         </div>
       </div>
     </header>
+    <!-- Header area end -->
+
+    <header>
+        <div class="rs-header-area rs-header-four has-theme-light-blue">
+            <div class="container-fluid">
+                <div class="rs-header-inner">
+                    <div class="rs-header-left">
+                        <div class="rs-header-logo-wrapper">
+                            <div class="rs-header-logo">
+                                <!-- <div class="rs-header-logo-bg"></div> -->
+                                <a href="index.html"><img src="assets/images/website/logo.jpeg" alt="logo" style="width: 150px; height: 70px; object-fit: contain;"></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="rs-header-menu">
+                        <div class="rs-theme-social has-transparent has-theme-blue">
+                            <a href="#"><i class="ri-twitter-x-line"></i></a>
+                            <a href="#"><i class="ri-facebook-fill"></i></a>
+                            <a href="#"><i class="ri-linkedin-fill"></i></a>
+                            <a href="#"><i class="ri-instagram-line"></i></a>
+                        </div>
+                        <nav id="mobile-menu-two" class="main-menu">
+                            <ul class="multipage-menu">
+                                <li>
+                                  <a href="index.html">Home</a>
+                                </li>
+                                <li class="active">
+                                  <a href="about.html">About</a>
+                                </li>
+                                <li>
+                                  <a href="services.html">Services</a>
+                                </li>
+                                <li>
+                                  <a href="calibrations.html">Calibrations</a>
+                                </li>
+                                <li>
+                                  <a href="turnkey-projects.html">Turnkey Projects</a>
+                                </li>
+                                <li>
+                                  <a href="blog.html">Blog</a>
+                                </li>
+                                <li>
+                                  <a href="contact.html">Contact</a>
+                                </li>
+                              </ul>
+                        </nav>
+                    </div>
+                    <div class="rs-header-right">
+                        <div class="rs-header-btn">
+                            <a class="rs-btn has-theme-light-blue has-icon has-bg" href="contact.html">Get In Touch
+                                <span class="icon-box">
+                                    <svg class="icon-first" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+                                        <path
+                                            d="M31.71,15.29l-10-10L20.29,6.71,28.59,15H0v2H28.59l-8.29,8.29,1.41,1.41,10-10A1,1,0,0,0,31.71,15.29Z">
+                                        </path>
+                                    </svg>
+                                    <svg class="icon-second" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+                                        <path
+                                            d="M31.71,15.29l-10-10L20.29,6.71,28.59,15H0v2H28.59l-8.29,8.29,1.41,1.41,10-10A1,1,0,0,0,31.71,15.29Z">
+                                        </path>
+                                    </svg>
+                                </span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
 
     <main>
+      <br />
+      <br />
       <!-- about area start -->
-      <section class="rs-about-area section-space rs-about-ten">
-        <div class="container">
+      <section class="rs-about-area rs-about-six">
+        <div class="rs-about-shape-one">
+          <img src="assets/images/shape/about-shape-01.png" alt="image" />
+        </div>
+        <div class="rs-about-shape-two">
+          <img src="assets/images/shape/about-shape-01.png" alt="image" />
+        </div>
+        <div class="container has-large">
+          <div class="row">
+            <div class="col-xl-12">
+              <h2 class="rs-about-title">About AMRS</h2>
+            </div>
+          </div>
           <div class="row g-5">
-            <div class="col-12">
+            <div class="col-xl-12">
               <div class="rs-about-wrapper">
-                <div class="rs-about-thumb-wrapper">
-                  <div class="rs-about-thumb">
-                    <img
-                      src="/assets/images/services/service2.jpg"
-                      alt="image"
-                    />
-                  </div>
-                  <div class="rs-about-counter-wrapper">
-                    <div class="rs-counter-item">
-                      <div class="rs-counter-content-wrapper">
-                        <div class="rs-counter-icon">
-                          <svg
-                            xmlns="http://www.w3.org/2000/svg"
-                            width="55"
-                            height="55"
-                            viewBox="0 0 55 55"
-                            fill="none"
-                          >
-                            <circle
-                              opacity="0.1"
-                              cx="27.5"
-                              cy="27.5"
-                              r="27.5"
-                              fill="#1F1F1F"
-                            ></circle>
-                            <path
-                              d="M43.543 41.25C43.543 41.25 45.8346 41.25 45.8346 38.9583C45.8346 36.6667 43.543 29.7917 34.3763 29.7917C25.2096 29.7917 22.918 36.6667 22.918 38.9583C22.918 41.25 25.2096 41.25 25.2096 41.25H43.543ZM25.2608 38.9583C25.2529 38.9574 25.2418 38.956 25.2283 38.9537C25.222 38.9527 25.2157 38.9515 25.2097 38.9504C25.213 38.3453 25.592 36.5908 26.9496 35.007C28.2194 33.5256 30.4408 32.0833 34.3763 32.0833C38.3118 32.0833 40.5332 33.5256 41.803 35.007C43.1606 36.5908 43.5396 38.3453 43.5429 38.9504C43.5369 38.9515 43.5306 38.9527 43.5243 38.9537C43.5108 38.956 43.4997 38.9574 43.4918 38.9583H25.2608Z"
-                              fill="white"
-                            ></path>
-                            <path
-                              d="M34.3763 25.2083C36.9076 25.2083 38.9596 23.1563 38.9596 20.625C38.9596 18.0937 36.9076 16.0417 34.3763 16.0417C31.845 16.0417 29.793 18.0937 29.793 20.625C29.793 23.1563 31.845 25.2083 34.3763 25.2083ZM41.2513 20.625C41.2513 24.422 38.1733 27.5 34.3763 27.5C30.5793 27.5 27.5013 24.422 27.5013 20.625C27.5013 16.828 30.5793 13.75 34.3763 13.75C38.1733 13.75 41.2513 16.828 41.2513 20.625Z"
-                              fill="white"
-                            ></path>
-                            <path
-                              d="M25.0628 30.4333C24.2199 30.1637 23.2836 29.9677 22.2449 29.8674C21.7308 29.8178 21.1916 29.7917 20.6263 29.7917C11.4596 29.7917 9.16797 36.6667 9.16797 38.9583C9.16797 40.4861 9.93186 41.25 11.4596 41.25H21.1221C20.7995 40.599 20.6263 39.8272 20.6263 38.9583C20.6263 36.6431 21.4908 34.2788 23.1238 32.3038C23.6817 31.629 24.3293 30.9997 25.0628 30.4333ZM20.4431 32.0844C19.0738 34.177 18.3346 36.5628 18.3346 38.9583H11.4596C11.4596 38.3608 11.836 36.5979 13.1996 35.007C14.4495 33.5488 16.6216 32.1284 20.4431 32.0844Z"
-                              fill="white"
-                            ></path>
-                            <path
-                              d="M12.6055 21.7708C12.6055 17.9739 15.6835 14.8958 19.4805 14.8958C23.2774 14.8958 26.3555 17.9739 26.3555 21.7708C26.3555 25.5678 23.2774 28.6458 19.4805 28.6458C15.6835 28.6458 12.6055 25.5678 12.6055 21.7708ZM19.4805 17.1875C16.9492 17.1875 14.8971 19.2395 14.8971 21.7708C14.8971 24.3021 16.9492 26.3542 19.4805 26.3542C22.0118 26.3542 24.0638 24.3021 24.0638 21.7708C24.0638 19.2395 22.0118 17.1875 19.4805 17.1875Z"
-                              fill="white"
-                            ></path>
-                          </svg>
-                        </div>
-                        <div class="rs-counter-number-item">
-                          <span
-                            class="rs-counter-number odometer"
-                            data-count="460"
-                            >00</span
-                          >
-                          <span class="prefix">+</span>
-                        </div>
-                      </div>
-                      <span class="rs-counter-title"
-                        ><span class="large-text">Highly</span> Specialised
-                        <br />
-                        Employees</span
-                      >
-                    </div>
-                  </div>
+                <div
+                  class="rs-about-thumb rs-image scroll_reveal reveal_left reveal-active"
+                >
+                  <img
+                    decoding="async"
+                    src="assets/images/about/about-thumb1.jpg"
+                    alt="image"
+                  />
                 </div>
                 <div class="rs-about-content-wrapper">
                   <div class="rs-section-title-wrapper">
                     <span
-                      class="rs-section-subtitle has-stroke justify-content-start"
+                      class="rs-section-subtitle has-theme-light-blue justify-content-start"
                     >
                       About AMRS
                     </span>
                     <h2
-                      class="rs-section-title rs-split-text-enable split-in-fade"
+                      class="rs-section-title has-theme-light-blue rs-split-text-enable split-in-fade mb-30"
                     >
                       Delivering Excellence
-                      <span class="rs-theme-orange">Since 1996</span> – Trusted
-                      Worldwide
+                      <span class="rs-theme-light-blue">Since 1996</span> –
+                      Trusted Worldwide
                     </h2>
-                    <br />
-                    <p class="descrip">
-                      We are a global solution provider with decades of
-                      expertise in ship repairs, retrofit projects, marine IT &
-                      software, dry dock attendance, automation, electronics,
-                      electrical works, naval architecture, spares supply, and a
-                      wide range of specialized marine and industrial services.
-                      From engine overhauls, hydraulics, pneumatics,
-                      instrumentation, and underwater inspections to boiler
-                      erection, tank cleaning, navigation equipment
-                      installation, LPG/LNG plant overhauls, and professional
-                      training programs, we ensure comprehensive support for our
-                      clients across every major marine and industrial hub
-                      worldwide.
-                    </p>
+                  </div>
+                  <div class="rs-about-tab">
+                    <ul class="nav nav-pills" id="pills-tab" role="tablist">
+                      <li class="nav-item" role="presentation">
+                        <button
+                          class="nav-link active"
+                          id="pills-item-one-tab"
+                          data-bs-toggle="pill"
+                          data-bs-target="#pills-item-one"
+                          type="button"
+                          role="tab"
+                          aria-controls="pills-item-one"
+                          aria-selected="true"
+                        >
+                          Our History
+                        </button>
+                      </li>
+                      <li class="nav-item" role="presentation">
+                        <button
+                          class="nav-link"
+                          id="pills-item-two-tab"
+                          data-bs-toggle="pill"
+                          data-bs-target="#pills-item-two"
+                          type="button"
+                          role="tab"
+                          aria-controls="pills-item-two"
+                          aria-selected="false"
+                        >
+                          Our Mission
+                        </button>
+                      </li>
+                      <li class="nav-item" role="presentation">
+                        <button
+                          class="nav-link"
+                          id="pills-item-three-tab"
+                          data-bs-toggle="pill"
+                          data-bs-target="#pills-item-three"
+                          type="button"
+                          role="tab"
+                          aria-controls="pills-item-three"
+                          aria-selected="false"
+                        >
+                          Our Vision
+                        </button>
+                      </li>
+                      <li class="nav-item" role="presentation">
+                        <button
+                          class="nav-link"
+                          id="pills-item-four-tab"
+                          data-bs-toggle="pill"
+                          data-bs-target="#pills-item-four"
+                          type="button"
+                          role="tab"
+                          aria-controls="pills-item-four"
+                          aria-selected="false"
+                        >
+                          Company Info
+                        </button>
+                      </li>
+                    </ul>
+                  </div>
+                  <div class="rs-aobut-tab-content-wrapper">
+                    <div
+                      class="tab-content rs-about-tab-anim"
+                      id="pills-tabContent"
+                    >
+                      <div
+                        class="tab-pane fade show active"
+                        id="pills-item-one"
+                        role="tabpanel"
+                        aria-labelledby="pills-item-one-tab"
+                        tabindex="0"
+                      >
+                        <div class="rs-about-tab-content">
+                          <p>
+                            Since 1996, AMRS has been a trusted name in marine
+                            and industrial services. Our rich history of
+                            excellence spans over 25 years, delivering
+                            innovative solutions in ship repairs, retrofit
+                            projects, and specialized marine services. We have
+                            grown from a dedicated team to a
+                            <span class="fw-6">global solution provider</span>
+                            with offices across continents.
+                          </p>
+                        </div>
+                      </div>
+                      <div
+                        class="tab-pane fade"
+                        id="pills-item-two"
+                        role="tabpanel"
+                        aria-labelledby="pills-item-two-tab"
+                        tabindex="0"
+                      >
+                        <div class="rs-about-tab-content">
+                          <p>
+                            Our mission is to provide comprehensive marine and
+                            industrial solutions that ensure safety,
+                            reliability, and operational excellence. From ship
+                            repairs and automation to naval architecture and
+                            professional training, we are committed to
+                            <span class="fw-6"
+                              >empowering industries worldwide</span
+                            >
+                            with cutting-edge expertise and unwavering support.
+                          </p>
+                        </div>
+                      </div>
+                      <div
+                        class="tab-pane fade"
+                        id="pills-item-three"
+                        role="tabpanel"
+                        aria-labelledby="pills-item-three-tab"
+                        tabindex="0"
+                      >
+                        <div class="rs-about-tab-content">
+                          <p>
+                            To be the world's most trusted partner in marine and
+                            industrial services, setting global standards for
+                            quality, innovation, and customer satisfaction. We
+                            envision a future where our expertise and dedication
+                            continue to
+                            <span class="fw-6">drive progress</span> across
+                            every major marine and industrial hub worldwide.
+                          </p>
+                        </div>
+                      </div>
+                      <div
+                        class="tab-pane fade"
+                        id="pills-item-four"
+                        role="tabpanel"
+                        aria-labelledby="pills-item-four-tab"
+                        tabindex="0"
+                      >
+                        <div class="rs-about-tab-content">
+                          <p>
+                            <span class="fw-6">AMRS Universal Solutions Private Limited</span> is a privately held company incorporated on <span class="fw-6">27th January, 2025</span>, and registered with the Ministry of Corporate Affairs (MCA), Government of India. The company operates under the jurisdiction of the Registrar of Companies, Mumbai (RoC–Mumbai).
+                          </p>
+                          <p>
+                            We are committed to delivering <span class="fw-6">reliable, efficient, and high-quality solutions</span> across our areas of expertise, with a strong focus on professionalism, integrity, and customer satisfaction. Our leadership team brings diverse experience and strategic insight, enabling us to adapt to industry needs and provide value-driven services to our clients.
+                          </p>
+                          <p>
+                            The company is led by its key management personnel, <span class="fw-6">Archana Malhan</span> and <span class="fw-6">Rajendra Prasad Sharma</span>, who guide the organization with a clear vision for sustainable growth and operational excellence.
+                          </p>
+                          <p>
+                            Our registered office is located at: <span class="fw-6">902-C, Eternity, Raheja Reflections, Thakur Village, Kandivali East, Mumbai, Maharashtra – 400101, India.</span>
+                          </p>
+                          <p>
+                            At AMRS Universal Solutions Private Limited, we strive to build <span class="fw-6">long-term relationships</span> with our clients by consistently delivering solutions that meet the highest standards of quality and trust.
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="rs-about-btn">
+                    <a
+                      class="rs-btn has-theme-light-blue has-icon has-bg"
+                      href="about.html"
+                      >Discover Us
+                      <span class="icon-box">
+                        <svg
+                          class="icon-first"
+                          xmlns="http://www.w3.org/2000/svg"
+                          viewBox="0 0 32 32"
+                        >
+                          <path
+                            d="M31.71,15.29l-10-10L20.29,6.71,28.59,15H0v2H28.59l-8.29,8.29,1.41,1.41,10-10A1,1,0,0,0,31.71,15.29Z"
+                          ></path>
+                        </svg>
+                        <svg
+                          class="icon-second"
+                          xmlns="http://www.w3.org/2000/svg"
+                          viewBox="0 0 32 32"
+                        >
+                          <path
+                            d="M31.71,15.29l-10-10L20.29,6.71,28.59,15H0v2H28.59l-8.29,8.29,1.41,1.41,10-10A1,1,0,0,0,31.71,15.29Z"
+                          ></path>
+                        </svg>
+                      </span>
+                    </a>
                   </div>
                 </div>
               </div>
@@ -463,1922 +374,307 @@
       <!-- about area end -->
 
       <!-- services area start -->
-      <section
-        class="rs-services-area rs-services-three section-space has-theme-orange rs-swiper"
-      >
-        <div class="container">
-          <div class="row g-5">
-            <div class="col-xl-3 col-lg-3">
-              <div class="rs-services-content-wrapper">
-                <div class="rs-section-title-wrapper">
-                  <span
-                    class="rs-section-subtitle has-theme-orange justify-content-start"
-                  >
-                    <svg
-                      xmlns="http://www.w3.org/2000/svg"
-                      width="11"
-                      height="15"
-                      viewBox="0 0 11 15"
-                      fill="none"
-                    >
-                      <path
-                        d="M3.14286 10L0 15L8.78104e-07 0L3.14286 5V10Z"
-                        fill="#EA5501"
-                      ></path>
-                      <path
-                        fill-rule="evenodd"
-                        clip-rule="evenodd"
-                        d="M6.28571 10L3.14286 15L3.14286 10L4.71428 7.5L3.14286 5L3.14286 0L6.28571 5L6.28571 10ZM6.28571 10L7.85714 7.5L6.28571 5V0L11 7.5L6.28571 15V10Z"
-                        fill="#EA5501"
-                      ></path>
-                    </svg>
-                    Services
-                  </span>
-                  <h2
-                    class="rs-section-title rs-split-text-enable split-in-fade"
-                  >
-                    Providing solutions of every kind
-                  </h2>
-                  <p class="descrip">
-                    Engines prime movers and exhaust gas turbochargers.
-                  </p>
-                </div>
-                <!-- If we need navigation buttons -->
-                <div class="rs-services-navigation">
-                  <button class="swiper-button-prev rs-swiper-btn">
-                    <i class="fa-regular fa-arrow-left"></i>
-                  </button>
-                  <button class="swiper-button-next rs-swiper-btn">
-                    <i class="fa-regular fa-arrow-right"></i>
-                  </button>
-                </div>
+      <section class="rs-services-area section-space-top rs-services-six">
+        <div class="container has-large">
+          <div class="row">
+            <div class="col-lg-12">
+              <div class="rs-section-subtitle-wrapper">
+                <span
+                  class="rs-section-subtitle has-theme-light-blue justify-content-start"
+                >
+                  Our Services
+                </span>
+                <div class="rs-section-border-line"></div>
               </div>
             </div>
-            <div class="col-xl-9 col-lg-9">
-              <div class="rs-services-slide-wrapper process-counts">
-                <div
-                  class="swiper"
-                  data-clone-slides="false"
-                  data-loop="false"
-                  data-speed="1500"
-                  data-autoplay="true"
-                  data-dots-dynamic="false"
-                  data-hover-pause="true"
-                  data-effect="false"
-                  data-delay="2500"
-                  data-item="3"
-                  data-item-xl="2"
-                  data-item-lg="2"
-                  data-item-md="2"
-                  data-item-sm="1"
-                  data-item-xs="1"
-                  data-item-mobile="1"
-                  data-margin="30"
-                  data-margin-xl="30"
+          </div>
+          <div class="row g-5 section-title-space align-items-center">
+            <div class="col-xl-6 col-lg-6 col-md-7">
+              <div class="rs-section-title-wrapper">
+                <h2
+                  class="rs-section-title has-theme-light-blue rs-split-text-enable split-in-fade"
                 >
-                  <div class="swiper-wrapper">
-                    <!-- Existing Services - Keep these -->
-                    <div class="swiper-slide">
-                      <div class="rs-services-item">
-                        <div class="rs-services-thumb">
-                          <a href="services-details.html?service=ship-repairs">
-                            <img
-                              src="assets/images/services/service1.jpg"
-                              alt="image"
-                          /></a>
-                        </div>
-                        <div class="rs-services-content">
-                          <h5 class="rs-services-title">
-                            <a href="services-details.html?service=ship-repairs"
-                              >Ship Repairs</a
-                            >
-                          </h5>
-                          <p class="descrip">
-                            We specialize in ship repairs with end-to-end marine
-                            services, covering maintenance, overhauls, and
-                            emergency support. Trusted by clients worldwide for
-                            reliability and expertise
-                          </p>
-                          <div class="rs-services-number"></div>
-                          <div class="rs-services-btn-wrapper">
-                            <div class="rs-services-text-btn underline">
-                              <a
-                                class="rs-text-btn"
-                                href="services-details.html?service=ship-repairs"
-                                >View Details</a
-                              >
-                            </div>
-                            <a
-                              class="rs-square-btn has-icon has-light-bg"
-                              href="services-details.html?service=ship-repairs"
-                            >
-                              <span class="icon-box">
-                                <svg
-                                  class="icon-first"
-                                  xmlns="http://www.w3.org/2000/svg"
-                                  width="12"
-                                  height="10"
-                                  viewBox="0 0 12 10"
-                                  fill="none"
-                                >
-                                  <path
-                                    fill-rule="evenodd"
-                                    clip-rule="evenodd"
-                                    d="M0 5C0 4.60551 0.319797 4.28571 0.714286 4.28571L8.98985 4.28571L5.92349 1.21936C5.64455 0.940417 5.64455 0.488155 5.92349 0.209209C6.20244 -0.0697365 6.6547 -0.0697365 6.93365 0.209209L11.2194 4.49492C11.4983 4.77387 11.4983 5.22613 11.2194 5.50508L6.93365 9.79079C6.6547 10.0697 6.20244 10.0697 5.92349 9.79079C5.64455 9.51184 5.64455 9.05958 5.92349 8.78064L8.98985 5.71429L0.714286 5.71429C0.319797 5.71429 0 5.39449 0 5Z"
-                                    fill="#616161"
-                                  ></path>
-                                </svg>
-                                <svg
-                                  class="icon-second"
-                                  xmlns="http://www.w3.org/2000/svg"
-                                  width="12"
-                                  height="10"
-                                  viewBox="0 0 12 10"
-                                  fill="none"
-                                >
-                                  <path
-                                    fill-rule="evenodd"
-                                    clip-rule="evenodd"
-                                    d="M0 5C0 4.60551 0.319797 4.28571 0.714286 4.28571L8.98985 4.28571L5.92349 1.21936C5.64455 0.940417 5.64455 0.488155 5.92349 0.209209C6.20244 -0.0697365 6.6547 -0.0697365 6.93365 0.209209L11.2194 4.49492C11.4983 4.77387 11.4983 5.22613 11.2194 5.50508L6.93365 9.79079C6.6547 10.0697 6.20244 10.0697 5.92349 9.79079C5.64455 9.51184 5.64455 9.05958 5.92349 8.78064L8.98985 5.71429L0.714286 5.71429C0.319797 5.71429 0 5.39449 0 5Z"
-                                    fill="#616161"
-                                  ></path>
-                                </svg>
-                              </span>
-                            </a>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                    <div class="swiper-slide">
-                      <div class="rs-services-item">
-                        <div class="rs-services-thumb">
-                          <a
-                            href="services-details.html?service=tug-barge-repairs"
-                            ><img
-                              src="assets/images/services/service2.jpg"
-                              alt="image"
-                          /></a>
-                        </div>
-                        <div class="rs-services-content">
-                          <h5 class="rs-services-title">
-                            <a
-                              href="services-details.html?service=tug-barge-repairs"
-                              >Tug & Barge Repairs</a
-                            >
-                          </h5>
-                          <p class="descrip">
-                            Specialized in the construction and repair of tugs
-                            and barges, delivering durable, efficient, and
-                            cost-effective solutions.
-                          </p>
-                          <div class="rs-services-number"></div>
-                          <div class="rs-services-btn-wrapper">
-                            <div class="rs-services-text-btn underline">
-                              <a
-                                class="rs-text-btn"
-                                href="services-details.html?service=tug-barge-repairs"
-                                >View Details</a
-                              >
-                            </div>
-                            <a
-                              class="rs-square-btn has-icon has-light-bg"
-                              href="services-details.html?service=tug-barge-repairs"
-                            >
-                              <span class="icon-box">
-                                <svg
-                                  class="icon-first"
-                                  xmlns="http://www.w3.org/2000/svg"
-                                  width="12"
-                                  height="10"
-                                  viewBox="0 0 12 10"
-                                  fill="none"
-                                >
-                                  <path
-                                    fill-rule="evenodd"
-                                    clip-rule="evenodd"
-                                    d="M0 5C0 4.60551 0.319797 4.28571 0.714286 4.28571L8.98985 4.28571L5.92349 1.21936C5.64455 0.940417 5.64455 0.488155 5.92349 0.209209C6.20244 -0.0697365 6.6547 -0.0697365 6.93365 0.209209L11.2194 4.49492C11.4983 4.77387 11.4983 5.22613 11.2194 5.50508L6.93365 9.79079C6.6547 10.0697 6.20244 10.0697 5.92349 9.79079C5.64455 9.51184 5.64455 9.05958 5.92349 8.78064L8.98985 5.71429L0.714286 5.71429C0.319797 5.71429 0 5.39449 0 5Z"
-                                    fill="#616161"
-                                  ></path>
-                                </svg>
-                                <svg
-                                  class="icon-second"
-                                  xmlns="http://www.w3.org/2000/svg"
-                                  width="12"
-                                  height="10"
-                                  viewBox="0 0 12 10"
-                                  fill="none"
-                                >
-                                  <path
-                                    fill-rule="evenodd"
-                                    clip-rule="evenodd"
-                                    d="M0 5C0 4.60551 0.319797 4.28571 0.714286 4.28571L8.98985 4.28571L5.92349 1.21936C5.64455 0.940417 5.64455 0.488155 5.92349 0.209209C6.20244 -0.0697365 6.6547 -0.0697365 6.93365 0.209209L11.2194 4.49492C11.4983 4.77387 11.4983 5.22613 11.2194 5.50508L6.93365 9.79079C6.6547 10.0697 6.20244 10.0697 5.92349 9.79079C5.64455 9.51184 5.64455 9.05958 5.92349 8.78064L8.98985 5.71429L0.714286 5.71429C0.319797 5.71429 0 5.39449 0 5Z"
-                                    fill="#616161"
-                                  ></path>
-                                </svg>
-                              </span>
-                            </a>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                    <div class="swiper-slide">
-                      <div class="rs-services-item">
-                        <div class="rs-services-thumb">
-                          <a
-                            href="services-details.html?service=fabrication-erection"
-                            ><img
-                              src="assets/images/services/service3.jpg"
-                              alt="image"
-                          /></a>
-                        </div>
-                        <div class="rs-services-content">
-                          <h5 class="rs-services-title">
-                            <a
-                              href="services-details.html?service=fabrication-erection"
-                              >Fabrication & Erection</a
-                            >
-                          </h5>
-                          <p class="descrip">
-                            Expertise in both heavy and light fabrication,
-                            tailored to meet diverse project-based requirements.
-                          </p>
-                          <div class="rs-services-number"></div>
-                          <div class="rs-services-btn-wrapper">
-                            <div class="rs-services-text-btn underline">
-                              <a
-                                class="rs-text-btn"
-                                href="services-details.html?service=fabrication-erection"
-                                >View Details</a
-                              >
-                            </div>
-                            <a
-                              class="rs-square-btn has-icon has-light-bg"
-                              href="services-details.html?service=fabrication-erection"
-                            >
-                              <span class="icon-box">
-                                <svg
-                                  class="icon-first"
-                                  xmlns="http://www.w3.org/2000/svg"
-                                  width="12"
-                                  height="10"
-                                  viewBox="0 0 12 10"
-                                  fill="none"
-                                >
-                                  <path
-                                    fill-rule="evenodd"
-                                    clip-rule="evenodd"
-                                    d="M0 5C0 4.60551 0.319797 4.28571 0.714286 4.28571L8.98985 4.28571L5.92349 1.21936C5.64455 0.940417 5.64455 0.488155 5.92349 0.209209C6.20244 -0.0697365 6.6547 -0.0697365 6.93365 0.209209L11.2194 4.49492C11.4983 4.77387 11.4983 5.22613 11.2194 5.50508L6.93365 9.79079C6.6547 10.0697 6.20244 10.0697 5.92349 9.79079C5.64455 9.51184 5.64455 9.05958 5.92349 8.78064L8.98985 5.71429L0.714286 5.71429C0.319797 5.71429 0 5.39449 0 5Z"
-                                    fill="#616161"
-                                  ></path>
-                                </svg>
-                                <svg
-                                  class="icon-second"
-                                  xmlns="http://www.w3.org/2000/svg"
-                                  width="12"
-                                  height="10"
-                                  viewBox="0 0 12 10"
-                                  fill="none"
-                                >
-                                  <path
-                                    fill-rule="evenodd"
-                                    clip-rule="evenodd"
-                                    d="M0 5C0 4.60551 0.319797 4.28571 0.714286 4.28571L8.98985 4.28571L5.92349 1.21936C5.64455 0.940417 5.64455 0.488155 5.92349 0.209209C6.20244 -0.0697365 6.6547 -0.0697365 6.93365 0.209209L11.2194 4.49492C11.4983 4.77387 11.4983 5.22613 11.2194 5.50508L6.93365 9.79079C6.6547 10.0697 6.20244 10.0697 5.92349 9.79079C5.64455 9.51184 5.64455 9.05958 5.92349 8.78064L8.98985 5.71429L0.714286 5.71429C0.319797 5.71429 0 5.39449 0 5Z"
-                                    fill="#616161"
-                                  ></path>
-                                </svg>
-                              </span>
-                            </a>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                    <div class="swiper-slide">
-                      <div class="rs-services-item">
-                        <div class="rs-services-thumb">
-                          <a
-                            href="services-details.html?service=industrial-jobs"
-                            ><img
-                              src="assets/images/services/service4.jpg"
-                              alt="image"
-                          /></a>
-                        </div>
-                        <div class="rs-services-content">
-                          <h5 class="rs-services-title">
-                            <a
-                              href="services-details.html?service=industrial-jobs"
-                              >Industrial Jobs</a
-                            >
-                          </h5>
-                          <p class="descrip">
-                            Providing structural maintenance and repair works
-                            for industrial plants, ensuring safety, durability,
-                            and operational efficiency.
-                          </p>
-                          <div class="rs-services-number"></div>
-                          <div class="rs-services-btn-wrapper">
-                            <div class="rs-services-text-btn underline">
-                              <a
-                                class="rs-text-btn"
-                                href="services-details.html?service=industrial-jobs"
-                                >View Details</a
-                              >
-                            </div>
-                            <a
-                              class="rs-square-btn has-icon has-light-bg"
-                              href="services-details.html?service=industrial-jobs"
-                            >
-                              <span class="icon-box">
-                                <svg
-                                  class="icon-first"
-                                  xmlns="http://www.w3.org/2000/svg"
-                                  width="12"
-                                  height="10"
-                                  viewBox="0 0 12 10"
-                                  fill="none"
-                                >
-                                  <path
-                                    fill-rule="evenodd"
-                                    clip-rule="evenodd"
-                                    d="M0 5C0 4.60551 0.319797 4.28571 0.714286 4.28571L8.98985 4.28571L5.92349 1.21936C5.64455 0.940417 5.64455 0.488155 5.92349 0.209209C6.20244 -0.0697365 6.6547 -0.0697365 6.93365 0.209209L11.2194 4.49492C11.4983 4.77387 11.4983 5.22613 11.2194 5.50508L6.93365 9.79079C6.6547 10.0697 6.20244 10.0697 5.92349 9.79079C5.64455 9.51184 5.64455 9.05958 5.92349 8.78064L8.98985 5.71429L0.714286 5.71429C0.319797 5.71429 0 5.39449 0 5Z"
-                                    fill="#616161"
-                                  ></path>
-                                </svg>
-                                <svg
-                                  class="icon-second"
-                                  xmlns="http://www.w3.org/2000/svg"
-                                  width="12"
-                                  height="10"
-                                  viewBox="0 0 12 10"
-                                  fill="none"
-                                >
-                                  <path
-                                    fill-rule="evenodd"
-                                    clip-rule="evenodd"
-                                    d="M0 5C0 4.60551 0.319797 4.28571 0.714286 4.28571L8.98985 4.28571L5.92349 1.21936C5.64455 0.940417 5.64455 0.488155 5.92349 0.209209C6.20244 -0.0697365 6.6547 -0.0697365 6.93365 0.209209L11.2194 4.49492C11.4983 4.77387 11.4983 5.22613 11.2194 5.50508L6.93365 9.79079C6.6547 10.0697 6.20244 10.0697 5.92349 9.79079C5.64455 9.51184 5.64455 9.05958 5.92349 8.78064L8.98985 5.71429L0.714286 5.71429C0.319797 5.71429 0 5.39449 0 5Z"
-                                    fill="#616161"
-                                  ></path>
-                                </svg>
-                              </span>
-                            </a>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                    <div class="swiper-slide">
-                      <div class="rs-services-item">
-                        <div class="rs-services-thumb">
-                          <a href="services-details.html?service=storage-tanks"
-                            ><img
-                              src="assets/images/services/service5.jpg"
-                              alt="image"
-                          /></a>
-                        </div>
-                        <div class="rs-services-content">
-                          <h5 class="rs-services-title">
-                            <a
-                              href="services-details.html?service=storage-tanks"
-                              >Storage Tanks</a
-                            >
-                          </h5>
-                          <p class="descrip">
-                            Proven expertise in constructing storage terminal
-                            tanks in Kandla, delivering robust and reliable
-                            solutions for the energy sector.
-                          </p>
-                          <div class="rs-services-number"></div>
-                          <div class="rs-services-btn-wrapper">
-                            <div class="rs-services-text-btn underline">
-                              <a
-                                class="rs-text-btn"
-                                href="services-details.html?service=storage-tanks"
-                                >View Details</a
-                              >
-                            </div>
-                            <a
-                              class="rs-square-btn has-icon has-light-bg"
-                              href="services-details.html?service=storage-tanks"
-                            >
-                              <span class="icon-box">
-                                <svg
-                                  class="icon-first"
-                                  xmlns="http://www.w3.org/2000/svg"
-                                  width="12"
-                                  height="10"
-                                  viewBox="0 0 12 10"
-                                  fill="none"
-                                >
-                                  <path
-                                    fill-rule="evenodd"
-                                    clip-rule="evenodd"
-                                    d="M0 5C0 4.60551 0.319797 4.28571 0.714286 4.28571L8.98985 4.28571L5.92349 1.21936C5.64455 0.940417 5.64455 0.488155 5.92349 0.209209C6.20244 -0.0697365 6.6547 -0.0697365 6.93365 0.209209L11.2194 4.49492C11.4983 4.77387 11.4983 5.22613 11.2194 5.50508L6.93365 9.79079C6.6547 10.0697 6.20244 10.0697 5.92349 9.79079C5.64455 9.51184 5.64455 9.05958 5.92349 8.78064L8.98985 5.71429L0.714286 5.71429C0.319797 5.71429 0 5.39449 0 5Z"
-                                    fill="#616161"
-                                  ></path>
-                                </svg>
-                                <svg
-                                  class="icon-second"
-                                  xmlns="http://www.w3.org/2000/svg"
-                                  width="12"
-                                  height="10"
-                                  viewBox="0 0 12 10"
-                                  fill="none"
-                                >
-                                  <path
-                                    fill-rule="evenodd"
-                                    clip-rule="evenodd"
-                                    d="M0 5C0 4.60551 0.319797 4.28571 0.714286 4.28571L8.98985 4.28571L5.92349 1.21936C5.64455 0.940417 5.64455 0.488155 5.92349 0.209209C6.20244 -0.0697365 6.6547 -0.0697365 6.93365 0.209209L11.2194 4.49492C11.4983 4.77387 11.4983 5.22613 11.2194 5.50508L6.93365 9.79079C6.6547 10.0697 6.20244 10.0697 5.92349 9.79079C5.64455 9.51184 5.64455 9.05958 5.92349 8.78064L8.98985 5.71429L0.714286 5.71429C0.319797 5.71429 0 5.39449 0 5Z"
-                                    fill="#616161"
-                                  ></path>
-                                </svg>
-                              </span>
-                            </a>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                    <div class="swiper-slide">
-                      <div class="rs-services-item">
-                        <div class="rs-services-thumb">
-                          <a
-                            href="services-details.html?service=automation-control-systems"
-                            ><img
-                              src="assets/images/services/service1.jpg"
-                              alt="image"
-                          /></a>
-                        </div>
-                        <div class="rs-services-content">
-                          <h5 class="rs-services-title">
-                            <a
-                              href="services-details.html?service=automation-control-systems"
-                              >Automation & Control Systems</a
-                            >
-                          </h5>
-                          <p class="descrip">
-                            Troubleshooting and upgrading PLCs, VFDs, and
-                            integrated ship control systems. Remote monitoring
-                            solutions for operational efficiency.
-                          </p>
-                          <div class="rs-services-number"></div>
-                          <div class="rs-services-btn-wrapper">
-                            <div class="rs-services-text-btn underline">
-                              <a
-                                class="rs-text-btn"
-                                href="services-details.html?service=automation-control-systems"
-                                >View Details</a
-                              >
-                            </div>
-                            <a
-                              class="rs-square-btn has-icon has-light-bg"
-                              href="services-details.html?service=automation-control-systems"
-                            >
-                              <span class="icon-box">
-                                <svg
-                                  class="icon-first"
-                                  xmlns="http://www.w3.org/2000/svg"
-                                  width="12"
-                                  height="10"
-                                  viewBox="0 0 12 10"
-                                  fill="none"
-                                >
-                                  <path
-                                    fill-rule="evenodd"
-                                    clip-rule="evenodd"
-                                    d="M0 5C0 4.60551 0.319797 4.28571 0.714286 4.28571L8.98985 4.28571L5.92349 1.21936C5.64455 0.940417 5.64455 0.488155 5.92349 0.209209C6.20244 -0.0697365 6.6547 -0.0697365 6.93365 0.209209L11.2194 4.49492C11.4983 4.77387 11.4983 5.22613 11.2194 5.50508L6.93365 9.79079C6.6547 10.0697 6.20244 10.0697 5.92349 9.79079C5.64455 9.51184 5.64455 9.05958 5.92349 8.78064L8.98985 5.71429L0.714286 5.71429C0.319797 5.71429 0 5.39449 0 5Z"
-                                    fill="#616161"
-                                  ></path>
-                                </svg>
-                                <svg
-                                  class="icon-second"
-                                  xmlns="http://www.w3.org/2000/svg"
-                                  width="12"
-                                  height="10"
-                                  viewBox="0 0 12 10"
-                                  fill="none"
-                                >
-                                  <path
-                                    fill-rule="evenodd"
-                                    clip-rule="evenodd"
-                                    d="M0 5C0 4.60551 0.319797 4.28571 0.714286 4.28571L8.98985 4.28571L5.92349 1.21936C5.64455 0.940417 5.64455 0.488155 5.92349 0.209209C6.20244 -0.0697365 6.6547 -0.0697365 6.93365 0.209209L11.2194 4.49492C11.4983 4.77387 11.4983 5.22613 11.2194 5.50508L6.93365 9.79079C6.6547 10.0697 6.20244 10.0697 5.92349 9.79079C5.64455 9.51184 5.64455 9.05958 5.92349 8.78064L8.98985 5.71429L0.714286 5.71429C0.319797 5.71429 0 5.39449 0 5Z"
-                                    fill="#616161"
-                                  ></path>
-                                </svg>
-                              </span>
-                            </a>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                    <!-- New Services from the list -->
-                    <div class="swiper-slide">
-                      <div class="rs-services-item">
-                        <div class="rs-services-thumb">
-                          <a href="services.html"
-                            ><img
-                              src="assets/images/services/service1.jpg"
-                              alt="image"
-                          /></a>
-                        </div>
-                        <div class="rs-services-content">
-                          <h5 class="rs-services-title">
-                            <a href="services.html">Hydraulic Systems</a>
-                          </h5>
-                          <p class="descrip">
-                            Service, repair, and overhaul of steering gears,
-                            deck cranes, and hatch covers. Onsite
-                            troubleshooting to minimise downtime.
-                          </p>
-                          <div class="rs-services-number"></div>
-                          <div class="rs-services-btn-wrapper">
-                            <div class="rs-services-text-btn underline">
-                              <a class="rs-text-btn" href="services.html"
-                                >View Details</a
-                              >
-                            </div>
-                            <a
-                              class="rs-square-btn has-icon has-light-bg"
-                              href="services.html"
-                            >
-                              <span class="icon-box">
-                                <svg
-                                  class="icon-first"
-                                  xmlns="http://www.w3.org/2000/svg"
-                                  width="12"
-                                  height="10"
-                                  viewBox="0 0 12 10"
-                                  fill="none"
-                                >
-                                  <path
-                                    fill-rule="evenodd"
-                                    clip-rule="evenodd"
-                                    d="M0 5C0 4.60551 0.319797 4.28571 0.714286 4.28571L8.98985 4.28571L5.92349 1.21936C5.64455 0.940417 5.64455 0.488155 5.92349 0.209209C6.20244 -0.0697365 6.6547 -0.0697365 6.93365 0.209209L11.2194 4.49492C11.4983 4.77387 11.4983 5.22613 11.2194 5.50508L6.93365 9.79079C6.6547 10.0697 6.20244 10.0697 5.92349 9.79079C5.64455 9.51184 5.64455 9.05958 5.92349 8.78064L8.98985 5.71429L0.714286 5.71429C0.319797 5.71429 0 5.39449 0 5Z"
-                                    fill="#616161"
-                                  ></path>
-                                </svg>
-                                <svg
-                                  class="icon-second"
-                                  xmlns="http://www.w3.org/2000/svg"
-                                  width="12"
-                                  height="10"
-                                  viewBox="0 0 12 10"
-                                  fill="none"
-                                >
-                                  <path
-                                    fill-rule="evenodd"
-                                    clip-rule="evenodd"
-                                    d="M0 5C0 4.60551 0.319797 4.28571 0.714286 4.28571L8.98985 4.28571L5.92349 1.21936C5.64455 0.940417 5.64455 0.488155 5.92349 0.209209C6.20244 -0.0697365 6.6547 -0.0697365 6.93365 0.209209L11.2194 4.49492C11.4983 4.77387 11.4983 5.22613 11.2194 5.50508L6.93365 9.79079C6.6547 10.0697 6.20244 10.0697 5.92349 9.79079C5.64455 9.51184 5.64455 9.05958 5.92349 8.78064L8.98985 5.71429L0.714286 5.71429C0.319797 5.71429 0 5.39449 0 5Z"
-                                    fill="#616161"
-                                  ></path>
-                                </svg>
-                              </span>
-                            </a>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                    <div class="swiper-slide">
-                      <div class="rs-services-item">
-                        <div class="rs-services-thumb">
-                          <a href="services.html"
-                            ><img
-                              src="assets/images/services/service1.jpg"
-                              alt="image"
-                          /></a>
-                        </div>
-                        <div class="rs-services-content">
-                          <h5 class="rs-services-title">
-                            <a href="services.html">Pneumatic Systems</a>
-                          </h5>
-                          <p class="descrip">
-                            Inspection and repair of air compressors, valves,
-                            and actuators. Leak detection and system
-                            optimisation for efficiency.
-                          </p>
-                          <div class="rs-services-number"></div>
-                          <div class="rs-services-btn-wrapper">
-                            <div class="rs-services-text-btn underline">
-                              <a class="rs-text-btn" href="services.html"
-                                >View Details</a
-                              >
-                            </div>
-                            <a
-                              class="rs-square-btn has-icon has-light-bg"
-                              href="services.html"
-                            >
-                              <span class="icon-box">
-                                <svg
-                                  class="icon-first"
-                                  xmlns="http://www.w3.org/2000/svg"
-                                  width="12"
-                                  height="10"
-                                  viewBox="0 0 12 10"
-                                  fill="none"
-                                >
-                                  <path
-                                    fill-rule="evenodd"
-                                    clip-rule="evenodd"
-                                    d="M0 5C0 4.60551 0.319797 4.28571 0.714286 4.28571L8.98985 4.28571L5.92349 1.21936C5.64455 0.940417 5.64455 0.488155 5.92349 0.209209C6.20244 -0.0697365 6.6547 -0.0697365 6.93365 0.209209L11.2194 4.49492C11.4983 4.77387 11.4983 5.22613 11.2194 5.50508L6.93365 9.79079C6.6547 10.0697 6.20244 10.0697 5.92349 9.79079C5.64455 9.51184 5.64455 9.05958 5.92349 8.78064L8.98985 5.71429L0.714286 5.71429C0.319797 5.71429 0 5.39449 0 5Z"
-                                    fill="#616161"
-                                  ></path>
-                                </svg>
-                                <svg
-                                  class="icon-second"
-                                  xmlns="http://www.w3.org/2000/svg"
-                                  width="12"
-                                  height="10"
-                                  viewBox="0 0 12 10"
-                                  fill="none"
-                                >
-                                  <path
-                                    fill-rule="evenodd"
-                                    clip-rule="evenodd"
-                                    d="M0 5C0 4.60551 0.319797 4.28571 0.714286 4.28571L8.98985 4.28571L5.92349 1.21936C5.64455 0.940417 5.64455 0.488155 5.92349 0.209209C6.20244 -0.0697365 6.6547 -0.0697365 6.93365 0.209209L11.2194 4.49492C11.4983 4.77387 11.4983 5.22613 11.2194 5.50508L6.93365 9.79079C6.6547 10.0697 6.20244 10.0697 5.92349 9.79079C5.64455 9.51184 5.64455 9.05958 5.92349 8.78064L8.98985 5.71429L0.714286 5.71429C0.319797 5.71429 0 5.39449 0 5Z"
-                                    fill="#616161"
-                                  ></path>
-                                </svg>
-                              </span>
-                            </a>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                    <div class="swiper-slide">
-                      <div class="rs-services-item">
-                        <div class="rs-services-thumb">
-                          <a href="services.html"
-                            ><img
-                              src="assets/images/services/service1.jpg"
-                              alt="image"
-                          /></a>
-                        </div>
-                        <div class="rs-services-content">
-                          <h5 class="rs-services-title">
-                            <a href="services.html">Navigation Equipment</a>
-                          </h5>
-                          <p class="descrip">
-                            Installation, calibration, and repair of radar, GPS,
-                            AIS, and ECDIS. Integration of bridge systems for
-                            seamless operation.
-                          </p>
-                          <div class="rs-services-number"></div>
-                          <div class="rs-services-btn-wrapper">
-                            <div class="rs-services-text-btn underline">
-                              <a class="rs-text-btn" href="services.html"
-                                >View Details</a
-                              >
-                            </div>
-                            <a
-                              class="rs-square-btn has-icon has-light-bg"
-                              href="services.html"
-                            >
-                              <span class="icon-box">
-                                <svg
-                                  class="icon-first"
-                                  xmlns="http://www.w3.org/2000/svg"
-                                  width="12"
-                                  height="10"
-                                  viewBox="0 0 12 10"
-                                  fill="none"
-                                >
-                                  <path
-                                    fill-rule="evenodd"
-                                    clip-rule="evenodd"
-                                    d="M0 5C0 4.60551 0.319797 4.28571 0.714286 4.28571L8.98985 4.28571L5.92349 1.21936C5.64455 0.940417 5.64455 0.488155 5.92349 0.209209C6.20244 -0.0697365 6.6547 -0.0697365 6.93365 0.209209L11.2194 4.49492C11.4983 4.77387 11.4983 5.22613 11.2194 5.50508L6.93365 9.79079C6.6547 10.0697 6.20244 10.0697 5.92349 9.79079C5.64455 9.51184 5.64455 9.05958 5.92349 8.78064L8.98985 5.71429L0.714286 5.71429C0.319797 5.71429 0 5.39449 0 5Z"
-                                    fill="#616161"
-                                  ></path>
-                                </svg>
-                                <svg
-                                  class="icon-second"
-                                  xmlns="http://www.w3.org/2000/svg"
-                                  width="12"
-                                  height="10"
-                                  viewBox="0 0 12 10"
-                                  fill="none"
-                                >
-                                  <path
-                                    fill-rule="evenodd"
-                                    clip-rule="evenodd"
-                                    d="M0 5C0 4.60551 0.319797 4.28571 0.714286 4.28571L8.98985 4.28571L5.92349 1.21936C5.64455 0.940417 5.64455 0.488155 5.92349 0.209209C6.20244 -0.0697365 6.6547 -0.0697365 6.93365 0.209209L11.2194 4.49492C11.4983 4.77387 11.4983 5.22613 11.2194 5.50508L6.93365 9.79079C6.6547 10.0697 6.20244 10.0697 5.92349 9.79079C5.64455 9.51184 5.64455 9.05958 5.92349 8.78064L8.98985 5.71429L0.714286 5.71429C0.319797 5.71429 0 5.39449 0 5Z"
-                                    fill="#616161"
-                                  ></path>
-                                </svg>
-                              </span>
-                            </a>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                    <!-- Continue adding remaining services -->
-                    <div class="swiper-slide">
-                      <div class="rs-services-item">
-                        <div class="rs-services-thumb">
-                          <a href="services.html"
-                            ><img
-                              src="assets/images/services/service1.jpg"
-                              alt="image"
-                          /></a>
-                        </div>
-                        <div class="rs-services-content">
-                          <h5 class="rs-services-title">
-                            <a href="services.html">Pipes & Piping Systems</a>
-                          </h5>
-                          <p class="descrip">
-                            Fabrication, renewal, and pressure testing of fuel,
-                            ballast, bilge, and freshwater lines. Corrosion
-                            prevention and emergency leak repairs.
-                          </p>
-                          <div class="rs-services-number"></div>
-                          <div class="rs-services-btn-wrapper">
-                            <div class="rs-services-text-btn underline">
-                              <a class="rs-text-btn" href="services.html"
-                                >View Details</a
-                              >
-                            </div>
-                            <a
-                              class="rs-square-btn has-icon has-light-bg"
-                              href="services.html"
-                            >
-                              <span class="icon-box">
-                                <svg
-                                  class="icon-first"
-                                  xmlns="http://www.w3.org/2000/svg"
-                                  width="12"
-                                  height="10"
-                                  viewBox="0 0 12 10"
-                                  fill="none"
-                                >
-                                  <path
-                                    fill-rule="evenodd"
-                                    clip-rule="evenodd"
-                                    d="M0 5C0 4.60551 0.319797 4.28571 0.714286 4.28571L8.98985 4.28571L5.92349 1.21936C5.64455 0.940417 5.64455 0.488155 5.92349 0.209209C6.20244 -0.0697365 6.6547 -0.0697365 6.93365 0.209209L11.2194 4.49492C11.4983 4.77387 11.4983 5.22613 11.2194 5.50508L6.93365 9.79079C6.6547 10.0697 6.20244 10.0697 5.92349 9.79079C5.64455 9.51184 5.64455 9.05958 5.92349 8.78064L8.98985 5.71429L0.714286 5.71429C0.319797 5.71429 0 5.39449 0 5Z"
-                                    fill="#616161"
-                                  ></path>
-                                </svg>
-                                <svg
-                                  class="icon-second"
-                                  xmlns="http://www.w3.org/2000/svg"
-                                  width="12"
-                                  height="10"
-                                  viewBox="0 0 12 10"
-                                  fill="none"
-                                >
-                                  <path
-                                    fill-rule="evenodd"
-                                    clip-rule="evenodd"
-                                    d="M0 5C0 4.60551 0.319797 4.28571 0.714286 4.28571L8.98985 4.28571L5.92349 1.21936C5.64455 0.940417 5.64455 0.488155 5.92349 0.209209C6.20244 -0.0697365 6.6547 -0.0697365 6.93365 0.209209L11.2194 4.49492C11.4983 4.77387 11.4983 5.22613 11.2194 5.50508L6.93365 9.79079C6.6547 10.0697 6.20244 10.0697 5.92349 9.79079C5.64455 9.51184 5.64455 9.05958 5.92349 8.78064L8.98985 5.71429L0.714286 5.71429C0.319797 5.71429 0 5.39449 0 5Z"
-                                    fill="#616161"
-                                  ></path>
-                                </svg>
-                              </span>
-                            </a>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                    <div class="swiper-slide">
-                      <div class="rs-services-item">
-                        <div class="rs-services-thumb">
-                          <a href="services.html"
-                            ><img
-                              src="assets/images/services/service1.jpg"
-                              alt="image"
-                          /></a>
-                        </div>
-                        <div class="rs-services-content">
-                          <h5 class="rs-services-title">
-                            <a href="services.html"
-                              >Painting & Surface Preparation</a
-                            >
-                          </h5>
-                          <p class="descrip">
-                            Grit/hydroblasting for hulls, decks, and tanks.
-                            Application of antifouling and marine coatings.
-                            Enhances lifespan and efficiency.
-                          </p>
-                          <div class="rs-services-number"></div>
-                          <div class="rs-services-btn-wrapper">
-                            <div class="rs-services-text-btn underline">
-                              <a class="rs-text-btn" href="services.html"
-                                >View Details</a
-                              >
-                            </div>
-                            <a
-                              class="rs-square-btn has-icon has-light-bg"
-                              href="services.html"
-                            >
-                              <span class="icon-box">
-                                <svg
-                                  class="icon-first"
-                                  xmlns="http://www.w3.org/2000/svg"
-                                  width="12"
-                                  height="10"
-                                  viewBox="0 0 12 10"
-                                  fill="none"
-                                >
-                                  <path
-                                    fill-rule="evenodd"
-                                    clip-rule="evenodd"
-                                    d="M0 5C0 4.60551 0.319797 4.28571 0.714286 4.28571L8.98985 4.28571L5.92349 1.21936C5.64455 0.940417 5.64455 0.488155 5.92349 0.209209C6.20244 -0.0697365 6.6547 -0.0697365 6.93365 0.209209L11.2194 4.49492C11.4983 4.77387 11.4983 5.22613 11.2194 5.50508L6.93365 9.79079C6.6547 10.0697 6.20244 10.0697 5.92349 9.79079C5.64455 9.51184 5.64455 9.05958 5.92349 8.78064L8.98985 5.71429L0.714286 5.71429C0.319797 5.71429 0 5.39449 0 5Z"
-                                    fill="#616161"
-                                  ></path>
-                                </svg>
-                                <svg
-                                  class="icon-second"
-                                  xmlns="http://www.w3.org/2000/svg"
-                                  width="12"
-                                  height="10"
-                                  viewBox="0 0 12 10"
-                                  fill="none"
-                                >
-                                  <path
-                                    fill-rule="evenodd"
-                                    clip-rule="evenodd"
-                                    d="M0 5C0 4.60551 0.319797 4.28571 0.714286 4.28571L8.98985 4.28571L5.92349 1.21936C5.64455 0.940417 5.64455 0.488155 5.92349 0.209209C6.20244 -0.0697365 6.6547 -0.0697365 6.93365 0.209209L11.2194 4.49492C11.4983 4.77387 11.4983 5.22613 11.2194 5.50508L6.93365 9.79079C6.6547 10.0697 6.20244 10.0697 5.92349 9.79079C5.64455 9.51184 5.64455 9.05958 5.92349 8.78064L8.98985 5.71429L0.714286 5.71429C0.319797 5.71429 0 5.39449 0 5Z"
-                                    fill="#616161"
-                                  ></path>
-                                </svg>
-                              </span>
-                            </a>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                    <div class="swiper-slide">
-                      <div class="rs-services-item">
-                        <div class="rs-services-thumb">
-                          <a href="services.html"
-                            ><img
-                              src="assets/images/services/service1.jpg"
-                              alt="image"
-                          /></a>
-                        </div>
-                        <div class="rs-services-content">
-                          <h5 class="rs-services-title">
-                            <a href="services.html"
-                              >Reconditioning Engine Parts</a
-                            >
-                          </h5>
-                          <p class="descrip">
-                            Precision machining of pistons, liners, and
-                            crankshafts to OEM specs. Dynamic balancing and
-                            non-destructive testing included.
-                          </p>
-                          <div class="rs-services-number"></div>
-                          <div class="rs-services-btn-wrapper">
-                            <div class="rs-services-text-btn underline">
-                              <a class="rs-text-btn" href="services.html"
-                                >View Details</a
-                              >
-                            </div>
-                            <a
-                              class="rs-square-btn has-icon has-light-bg"
-                              href="services.html"
-                            >
-                              <span class="icon-box">
-                                <svg
-                                  class="icon-first"
-                                  xmlns="http://www.w3.org/2000/svg"
-                                  width="12"
-                                  height="10"
-                                  viewBox="0 0 12 10"
-                                  fill="none"
-                                >
-                                  <path
-                                    fill-rule="evenodd"
-                                    clip-rule="evenodd"
-                                    d="M0 5C0 4.60551 0.319797 4.28571 0.714286 4.28571L8.98985 4.28571L5.92349 1.21936C5.64455 0.940417 5.64455 0.488155 5.92349 0.209209C6.20244 -0.0697365 6.6547 -0.0697365 6.93365 0.209209L11.2194 4.49492C11.4983 4.77387 11.4983 5.22613 11.2194 5.50508L6.93365 9.79079C6.6547 10.0697 6.20244 10.0697 5.92349 9.79079C5.64455 9.51184 5.64455 9.05958 5.92349 8.78064L8.98985 5.71429L0.714286 5.71429C0.319797 5.71429 0 5.39449 0 5Z"
-                                    fill="#616161"
-                                  ></path>
-                                </svg>
-                                <svg
-                                  class="icon-second"
-                                  xmlns="http://www.w3.org/2000/svg"
-                                  width="12"
-                                  height="10"
-                                  viewBox="0 0 12 10"
-                                  fill="none"
-                                >
-                                  <path
-                                    fill-rule="evenodd"
-                                    clip-rule="evenodd"
-                                    d="M0 5C0 4.60551 0.319797 4.28571 0.714286 4.28571L8.98985 4.28571L5.92349 1.21936C5.64455 0.940417 5.64455 0.488155 5.92349 0.209209C6.20244 -0.0697365 6.6547 -0.0697365 6.93365 0.209209L11.2194 4.49492C11.4983 4.77387 11.4983 5.22613 11.2194 5.50508L6.93365 9.79079C6.6547 10.0697 6.20244 10.0697 5.92349 9.79079C5.64455 9.51184 5.64455 9.05958 5.92349 8.78064L8.98985 5.71429L0.714286 5.71429C0.319797 5.71429 0 5.39449 0 5Z"
-                                    fill="#616161"
-                                  ></path>
-                                </svg>
-                              </span>
-                            </a>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                    <!-- Continue with remaining services -->
-                    <div class="swiper-slide">
-                      <div class="rs-services-item">
-                        <div class="rs-services-thumb">
-                          <a href="services.html"
-                            ><img
-                              src="assets/images/services/service1.jpg"
-                              alt="image"
-                          /></a>
-                        </div>
-                        <div class="rs-services-content">
-                          <h5 class="rs-services-title">
-                            <a href="services.html"
-                              >Diving & Underwater Services</a
-                            >
-                          </h5>
-                          <p class="descrip">
-                            Certified underwater hull cleaning, inspections, and
-                            repairs. Propeller polishing and emergency welding
-                            without drydocking.
-                          </p>
-                          <div class="rs-services-number"></div>
-                          <div class="rs-services-btn-wrapper">
-                            <div class="rs-services-text-btn underline">
-                              <a class="rs-text-btn" href="services.html"
-                                >View Details</a
-                              >
-                            </div>
-                            <a
-                              class="rs-square-btn has-icon has-light-bg"
-                              href="services.html"
-                            >
-                              <span class="icon-box">
-                                <svg
-                                  class="icon-first"
-                                  xmlns="http://www.w3.org/2000/svg"
-                                  width="12"
-                                  height="10"
-                                  viewBox="0 0 12 10"
-                                  fill="none"
-                                >
-                                  <path
-                                    fill-rule="evenodd"
-                                    clip-rule="evenodd"
-                                    d="M0 5C0 4.60551 0.319797 4.28571 0.714286 4.28571L8.98985 4.28571L5.92349 1.21936C5.64455 0.940417 5.64455 0.488155 5.92349 0.209209C6.20244 -0.0697365 6.6547 -0.0697365 6.93365 0.209209L11.2194 4.49492C11.4983 4.77387 11.4983 5.22613 11.2194 5.50508L6.93365 9.79079C6.6547 10.0697 6.20244 10.0697 5.92349 9.79079C5.64455 9.51184 5.64455 9.05958 5.92349 8.78064L8.98985 5.71429L0.714286 5.71429C0.319797 5.71429 0 5.39449 0 5Z"
-                                    fill="#616161"
-                                  ></path>
-                                </svg>
-                                <svg
-                                  class="icon-second"
-                                  xmlns="http://www.w3.org/2000/svg"
-                                  width="12"
-                                  height="10"
-                                  viewBox="0 0 12 10"
-                                  fill="none"
-                                >
-                                  <path
-                                    fill-rule="evenodd"
-                                    clip-rule="evenodd"
-                                    d="M0 5C0 4.60551 0.319797 4.28571 0.714286 4.28571L8.98985 4.28571L5.92349 1.21936C5.64455 0.940417 5.64455 0.488155 5.92349 0.209209C6.20244 -0.0697365 6.6547 -0.0697365 6.93365 0.209209L11.2194 4.49492C11.4983 4.77387 11.4983 5.22613 11.2194 5.50508L6.93365 9.79079C6.6547 10.0697 6.20244 10.0697 5.92349 9.79079C5.64455 9.51184 5.64455 9.05958 5.92349 8.78064L8.98985 5.71429L0.714286 5.71429C0.319797 5.71429 0 5.39449 0 5Z"
-                                    fill="#616161"
-                                  ></path>
-                                </svg>
-                              </span>
-                            </a>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                    <div class="swiper-slide">
-                      <div class="rs-services-item">
-                        <div class="rs-services-thumb">
-                          <a href="services.html"
-                            ><img
-                              src="assets/images/services/service1.jpg"
-                              alt="image"
-                          /></a>
-                        </div>
-                        <div class="rs-services-content">
-                          <h5 class="rs-services-title">
-                            <a href="services.html">Insulation & Lagging</a>
-                          </h5>
-                          <p class="descrip">
-                            Thermal and acoustic lagging for machinery spaces,
-                            exhaust systems, and accommodation areas.
-                            Fire-resistant materials for crew safety.
-                          </p>
-                          <div class="rs-services-number"></div>
-                          <div class="rs-services-btn-wrapper">
-                            <div class="rs-services-text-btn underline">
-                              <a class="rs-text-btn" href="services.html"
-                                >View Details</a
-                              >
-                            </div>
-                            <a
-                              class="rs-square-btn has-icon has-light-bg"
-                              href="services.html"
-                            >
-                              <span class="icon-box">
-                                <svg
-                                  class="icon-first"
-                                  xmlns="http://www.w3.org/2000/svg"
-                                  width="12"
-                                  height="10"
-                                  viewBox="0 0 12 10"
-                                  fill="none"
-                                >
-                                  <path
-                                    fill-rule="evenodd"
-                                    clip-rule="evenodd"
-                                    d="M0 5C0 4.60551 0.319797 4.28571 0.714286 4.28571L8.98985 4.28571L5.92349 1.21936C5.64455 0.940417 5.64455 0.488155 5.92349 0.209209C6.20244 -0.0697365 6.6547 -0.0697365 6.93365 0.209209L11.2194 4.49492C11.4983 4.77387 11.4983 5.22613 11.2194 5.50508L6.93365 9.79079C6.6547 10.0697 6.20244 10.0697 5.92349 9.79079C5.64455 9.51184 5.64455 9.05958 5.92349 8.78064L8.98985 5.71429L0.714286 5.71429C0.319797 5.71429 0 5.39449 0 5Z"
-                                    fill="#616161"
-                                  ></path>
-                                </svg>
-                                <svg
-                                  class="icon-second"
-                                  xmlns="http://www.w3.org/2000/svg"
-                                  width="12"
-                                  height="10"
-                                  viewBox="0 0 12 10"
-                                  fill="none"
-                                >
-                                  <path
-                                    fill-rule="evenodd"
-                                    clip-rule="evenodd"
-                                    d="M0 5C0 4.60551 0.319797 4.28571 0.714286 4.28571L8.98985 4.28571L5.92349 1.21936C5.64455 0.940417 5.64455 0.488155 5.92349 0.209209C6.20244 -0.0697365 6.6547 -0.0697365 6.93365 0.209209L11.2194 4.49492C11.4983 4.77387 11.4983 5.22613 11.2194 5.50508L6.93365 9.79079C6.6547 10.0697 6.20244 10.0697 5.92349 9.79079C5.64455 9.51184 5.64455 9.05958 5.92349 8.78064L8.98985 5.71429L0.714286 5.71429C0.319797 5.71429 0 5.39449 0 5Z"
-                                    fill="#616161"
-                                  ></path>
-                                </svg>
-                              </span>
-                            </a>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                    <div class="swiper-slide">
-                      <div class="rs-services-item">
-                        <div class="rs-services-thumb">
-                          <a href="services.html"
-                            ><img
-                              src="assets/images/services/service1.jpg"
-                              alt="image"
-                          /></a>
-                        </div>
-                        <div class="rs-services-content">
-                          <h5 class="rs-services-title">
-                            <a href="services.html">Accommodation & Sanitary</a>
-                          </h5>
-                          <p class="descrip">
-                            Cabin, mess room, and galley refurbishments with
-                            durable marine finishes. Plumbing and fixture
-                            upgrades to IMO standards.
-                          </p>
-                          <div class="rs-services-number"></div>
-                          <div class="rs-services-btn-wrapper">
-                            <div class="rs-services-text-btn underline">
-                              <a class="rs-text-btn" href="services.html"
-                                >View Details</a
-                              >
-                            </div>
-                            <a
-                              class="rs-square-btn has-icon has-light-bg"
-                              href="services.html"
-                            >
-                              <span class="icon-box">
-                                <svg
-                                  class="icon-first"
-                                  xmlns="http://www.w3.org/2000/svg"
-                                  width="12"
-                                  height="10"
-                                  viewBox="0 0 12 10"
-                                  fill="none"
-                                >
-                                  <path
-                                    fill-rule="evenodd"
-                                    clip-rule="evenodd"
-                                    d="M0 5C0 4.60551 0.319797 4.28571 0.714286 4.28571L8.98985 4.28571L5.92349 1.21936C5.64455 0.940417 5.64455 0.488155 5.92349 0.209209C6.20244 -0.0697365 6.6547 -0.0697365 6.93365 0.209209L11.2194 4.49492C11.4983 4.77387 11.4983 5.22613 11.2194 5.50508L6.93365 9.79079C6.6547 10.0697 6.20244 10.0697 5.92349 9.79079C5.64455 9.51184 5.64455 9.05958 5.92349 8.78064L8.98985 5.71429L0.714286 5.71429C0.319797 5.71429 0 5.39449 0 5Z"
-                                    fill="#616161"
-                                  ></path>
-                                </svg>
-                                <svg
-                                  class="icon-second"
-                                  xmlns="http://www.w3.org/2000/svg"
-                                  width="12"
-                                  height="10"
-                                  viewBox="0 0 12 10"
-                                  fill="none"
-                                >
-                                  <path
-                                    fill-rule="evenodd"
-                                    clip-rule="evenodd"
-                                    d="M0 5C0 4.60551 0.319797 4.28571 0.714286 4.28571L8.98985 4.28571L5.92349 1.21936C5.64455 0.940417 5.64455 0.488155 5.92349 0.209209C6.20244 -0.0697365 6.6547 -0.0697365 6.93365 0.209209L11.2194 4.49492C11.4983 4.77387 11.4983 5.22613 11.2194 5.50508L6.93365 9.79079C6.6547 10.0697 6.20244 10.0697 5.92349 9.79079C5.64455 9.51184 5.64455 9.05958 5.92349 8.78064L8.98985 5.71429L0.714286 5.71429C0.319797 5.71429 0 5.39449 0 5Z"
-                                    fill="#616161"
-                                  ></path>
-                                </svg>
-                              </span>
-                            </a>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                    <div class="swiper-slide">
-                      <div class="rs-services-item">
-                        <div class="rs-services-thumb">
-                          <a href="services.html"
-                            ><img
-                              src="assets/images/services/service1.jpg"
-                              alt="image"
-                          /></a>
-                        </div>
-                        <div class="rs-services-content">
-                          <h5 class="rs-services-title">
-                            <a href="services.html"
-                              >BWTS (Ballast Water Treatment Systems)</a
-                            >
-                          </h5>
-                          <p class="descrip">
-                            Supply, installation, and retrofit of class-approved
-                            BWTS units. Electrical, piping, and integration
-                            works covered.
-                          </p>
-                          <div class="rs-services-number"></div>
-                          <div class="rs-services-btn-wrapper">
-                            <div class="rs-services-text-btn underline">
-                              <a class="rs-text-btn" href="services.html"
-                                >View Details</a
-                              >
-                            </div>
-                            <a
-                              class="rs-square-btn has-icon has-light-bg"
-                              href="services.html"
-                            >
-                              <span class="icon-box">
-                                <svg
-                                  class="icon-first"
-                                  xmlns="http://www.w3.org/2000/svg"
-                                  width="12"
-                                  height="10"
-                                  viewBox="0 0 12 10"
-                                  fill="none"
-                                >
-                                  <path
-                                    fill-rule="evenodd"
-                                    clip-rule="evenodd"
-                                    d="M0 5C0 4.60551 0.319797 4.28571 0.714286 4.28571L8.98985 4.28571L5.92349 1.21936C5.64455 0.940417 5.64455 0.488155 5.92349 0.209209C6.20244 -0.0697365 6.6547 -0.0697365 6.93365 0.209209L11.2194 4.49492C11.4983 4.77387 11.4983 5.22613 11.2194 5.50508L6.93365 9.79079C6.6547 10.0697 6.20244 10.0697 5.92349 9.79079C5.64455 9.51184 5.64455 9.05958 5.92349 8.78064L8.98985 5.71429L0.714286 5.71429C0.319797 5.71429 0 5.39449 0 5Z"
-                                    fill="#616161"
-                                  ></path>
-                                </svg>
-                                <svg
-                                  class="icon-second"
-                                  xmlns="http://www.w3.org/2000/svg"
-                                  width="12"
-                                  height="10"
-                                  viewBox="0 0 12 10"
-                                  fill="none"
-                                >
-                                  <path
-                                    fill-rule="evenodd"
-                                    clip-rule="evenodd"
-                                    d="M0 5C0 4.60551 0.319797 4.28571 0.714286 4.28571L8.98985 4.28571L5.92349 1.21936C5.64455 0.940417 5.64455 0.488155 5.92349 0.209209C6.20244 -0.0697365 6.6547 -0.0697365 6.93365 0.209209L11.2194 4.49492C11.4983 4.77387 11.4983 5.22613 11.2194 5.50508L6.93365 9.79079C6.6547 10.0697 6.20244 10.0697 5.92349 9.79079C5.64455 9.51184 5.64455 9.05958 5.92349 8.78064L8.98985 5.71429L0.714286 5.71429C0.319797 5.71429 0 5.39449 0 5Z"
-                                    fill="#616161"
-                                  ></path>
-                                </svg>
-                              </span>
-                            </a>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                    <div class="swiper-slide">
-                      <div class="rs-services-item">
-                        <div class="rs-services-thumb">
-                          <a href="services.html"
-                            ><img
-                              src="assets/images/services/service1.jpg"
-                              alt="image"
-                          /></a>
-                        </div>
-                        <div class="rs-services-content">
-                          <h5 class="rs-services-title">
-                            <a href="services.html"
-                              >EGCS (Exhaust Gas Cleaning Systems)</a
-                            >
-                          </h5>
-                          <p class="descrip">
-                            Installation and maintenance of SOx scrubbers for
-                            IMO 2020 compliance. Structural and piping
-                            modifications with control system integration.
-                          </p>
-                          <div class="rs-services-number"></div>
-                          <div class="rs-services-btn-wrapper">
-                            <div class="rs-services-text-btn underline">
-                              <a class="rs-text-btn" href="services.html"
-                                >View Details</a
-                              >
-                            </div>
-                            <a
-                              class="rs-square-btn has-icon has-light-bg"
-                              href="services.html"
-                            >
-                              <span class="icon-box">
-                                <svg
-                                  class="icon-first"
-                                  xmlns="http://www.w3.org/2000/svg"
-                                  width="12"
-                                  height="10"
-                                  viewBox="0 0 12 10"
-                                  fill="none"
-                                >
-                                  <path
-                                    fill-rule="evenodd"
-                                    clip-rule="evenodd"
-                                    d="M0 5C0 4.60551 0.319797 4.28571 0.714286 4.28571L8.98985 4.28571L5.92349 1.21936C5.64455 0.940417 5.64455 0.488155 5.92349 0.209209C6.20244 -0.0697365 6.6547 -0.0697365 6.93365 0.209209L11.2194 4.49492C11.4983 4.77387 11.4983 5.22613 11.2194 5.50508L6.93365 9.79079C6.6547 10.0697 6.20244 10.0697 5.92349 9.79079C5.64455 9.51184 5.64455 9.05958 5.92349 8.78064L8.98985 5.71429L0.714286 5.71429C0.319797 5.71429 0 5.39449 0 5Z"
-                                    fill="#616161"
-                                  ></path>
-                                </svg>
-                                <svg
-                                  class="icon-second"
-                                  xmlns="http://www.w3.org/2000/svg"
-                                  width="12"
-                                  height="10"
-                                  viewBox="0 0 12 10"
-                                  fill="none"
-                                >
-                                  <path
-                                    fill-rule="evenodd"
-                                    clip-rule="evenodd"
-                                    d="M0 5C0 4.60551 0.319797 4.28571 0.714286 4.28571L8.98985 4.28571L5.92349 1.21936C5.64455 0.940417 5.64455 0.488155 5.92349 0.209209C6.20244 -0.0697365 6.6547 -0.0697365 6.93365 0.209209L11.2194 4.49492C11.4983 4.77387 11.4983 5.22613 11.2194 5.50508L6.93365 9.79079C6.6547 10.0697 6.20244 10.0697 5.92349 9.79079C5.64455 9.51184 5.64455 9.05958 5.92349 8.78064L8.98985 5.71429L0.714286 5.71429C0.319797 5.71429 0 5.39449 0 5Z"
-                                    fill="#616161"
-                                  ></path>
-                                </svg>
-                              </span>
-                            </a>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                    <div class="swiper-slide">
-                      <div class="rs-services-item">
-                        <div class="rs-services-thumb">
-                          <a href="services.html"
-                            ><img
-                              src="assets/images/services/service1.jpg"
-                              alt="image"
-                          /></a>
-                        </div>
-                        <div class="rs-services-content">
-                          <h5 class="rs-services-title">
-                            <a href="services.html"
-                              >Anchor & Windlass Winches</a
-                            >
-                          </h5>
-                          <p class="descrip">
-                            Complete overhaul, brake system repair, and load
-                            testing of mooring and anchor equipment. OEM parts
-                            sourcing for reliability.
-                          </p>
-                          <div class="rs-services-number"></div>
-                          <div class="rs-services-btn-wrapper">
-                            <div class="rs-services-text-btn underline">
-                              <a class="rs-text-btn" href="services.html"
-                                >View Details</a
-                              >
-                            </div>
-                            <a
-                              class="rs-square-btn has-icon has-light-bg"
-                              href="services.html"
-                            >
-                              <span class="icon-box">
-                                <svg
-                                  class="icon-first"
-                                  xmlns="http://www.w3.org/2000/svg"
-                                  width="12"
-                                  height="10"
-                                  viewBox="0 0 12 10"
-                                  fill="none"
-                                >
-                                  <path
-                                    fill-rule="evenodd"
-                                    clip-rule="evenodd"
-                                    d="M0 5C0 4.60551 0.319797 4.28571 0.714286 4.28571L8.98985 4.28571L5.92349 1.21936C5.64455 0.940417 5.64455 0.488155 5.92349 0.209209C6.20244 -0.0697365 6.6547 -0.0697365 6.93365 0.209209L11.2194 4.49492C11.4983 4.77387 11.4983 5.22613 11.2194 5.50508L6.93365 9.79079C6.6547 10.0697 6.20244 10.0697 5.92349 9.79079C5.64455 9.51184 5.64455 9.05958 5.92349 8.78064L8.98985 5.71429L0.714286 5.71429C0.319797 5.71429 0 5.39449 0 5Z"
-                                    fill="#616161"
-                                  ></path>
-                                </svg>
-                                <svg
-                                  class="icon-second"
-                                  xmlns="http://www.w3.org/2000/svg"
-                                  width="12"
-                                  height="10"
-                                  viewBox="0 0 12 10"
-                                  fill="none"
-                                >
-                                  <path
-                                    fill-rule="evenodd"
-                                    clip-rule="evenodd"
-                                    d="M0 5C0 4.60551 0.319797 4.28571 0.714286 4.28571L8.98985 4.28571L5.92349 1.21936C5.64455 0.940417 5.64455 0.488155 5.92349 0.209209C6.20244 -0.0697365 6.6547 -0.0697365 6.93365 0.209209L11.2194 4.49492C11.4983 4.77387 11.4983 5.22613 11.2194 5.50508L6.93365 9.79079C6.6547 10.0697 6.20244 10.0697 5.92349 9.79079C5.64455 9.51184 5.64455 9.05958 5.92349 8.78064L8.98985 5.71429L0.714286 5.71429C0.319797 5.71429 0 5.39449 0 5Z"
-                                    fill="#616161"
-                                  ></path>
-                                </svg>
-                              </span>
-                            </a>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                    <!-- Add remaining auxiliary machinery services -->
-                    <div class="swiper-slide">
-                      <div class="rs-services-item">
-                        <div class="rs-services-thumb">
-                          <a href="services.html"
-                            ><img
-                              src="assets/images/services/service1.jpg"
-                              alt="image"
-                          /></a>
-                        </div>
-                        <div class="rs-services-content">
-                          <h5 class="rs-services-title">
-                            <a href="services.html"
-                              >Auxiliary Machinery – Pumps Division</a
-                            >
-                          </h5>
-                          <p class="descrip">
-                            Overhaul, seal replacement, and performance testing
-                            for cargo, ballast, bilge, and fire pumps. Flow and
-                            pressure calibration to OEM specs.
-                          </p>
-                          <div class="rs-services-number"></div>
-                          <div class="rs-services-btn-wrapper">
-                            <div class="rs-services-text-btn underline">
-                              <a class="rs-text-btn" href="services.html"
-                                >View Details</a
-                              >
-                            </div>
-                            <a
-                              class="rs-square-btn has-icon has-light-bg"
-                              href="services.html"
-                            >
-                              <span class="icon-box">
-                                <svg
-                                  class="icon-first"
-                                  xmlns="http://www.w3.org/2000/svg"
-                                  width="12"
-                                  height="10"
-                                  viewBox="0 0 12 10"
-                                  fill="none"
-                                >
-                                  <path
-                                    fill-rule="evenodd"
-                                    clip-rule="evenodd"
-                                    d="M0 5C0 4.60551 0.319797 4.28571 0.714286 4.28571L8.98985 4.28571L5.92349 1.21936C5.64455 0.940417 5.64455 0.488155 5.92349 0.209209C6.20244 -0.0697365 6.6547 -0.0697365 6.93365 0.209209L11.2194 4.49492C11.4983 4.77387 11.4983 5.22613 11.2194 5.50508L6.93365 9.79079C6.6547 10.0697 6.20244 10.0697 5.92349 9.79079C5.64455 9.51184 5.64455 9.05958 5.92349 8.78064L8.98985 5.71429L0.714286 5.71429C0.319797 5.71429 0 5.39449 0 5Z"
-                                    fill="#616161"
-                                  ></path>
-                                </svg>
-                                <svg
-                                  class="icon-second"
-                                  xmlns="http://www.w3.org/2000/svg"
-                                  width="12"
-                                  height="10"
-                                  viewBox="0 0 12 10"
-                                  fill="none"
-                                >
-                                  <path
-                                    fill-rule="evenodd"
-                                    clip-rule="evenodd"
-                                    d="M0 5C0 4.60551 0.319797 4.28571 0.714286 4.28571L8.98985 4.28571L5.92349 1.21936C5.64455 0.940417 5.64455 0.488155 5.92349 0.209209C6.20244 -0.0697365 6.6547 -0.0697365 6.93365 0.209209L11.2194 4.49492C11.4983 4.77387 11.4983 5.22613 11.2194 5.50508L6.93365 9.79079C6.6547 10.0697 6.20244 10.0697 5.92349 9.79079C5.64455 9.51184 5.64455 9.05958 5.92349 8.78064L8.98985 5.71429L0.714286 5.71429C0.319797 5.71429 0 5.39449 0 5Z"
-                                    fill="#616161"
-                                  ></path>
-                                </svg>
-                              </span>
-                            </a>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                    <div class="swiper-slide">
-                      <div class="rs-services-item">
-                        <div class="rs-services-thumb">
-                          <a href="services.html"
-                            ><img
-                              src="assets/images/services/service1.jpg"
-                              alt="image"
-                          /></a>
-                        </div>
-                        <div class="rs-services-content">
-                          <h5 class="rs-services-title">
-                            <a href="services.html"
-                              >Auxiliary Machinery – Purifiers & Separators</a
-                            >
-                          </h5>
-                          <p class="descrip">
-                            Servicing of fuel and lube oil purifiers. Bowl
-                            balancing, spindle renewal, and automation checks.
-                            Ensures clean fuel supply and engine protection.
-                          </p>
-                          <div class="rs-services-number"></div>
-                          <div class="rs-services-btn-wrapper">
-                            <div class="rs-services-text-btn underline">
-                              <a class="rs-text-btn" href="services.html"
-                                >View Details</a
-                              >
-                            </div>
-                            <a
-                              class="rs-square-btn has-icon has-light-bg"
-                              href="services.html"
-                            >
-                              <span class="icon-box">
-                                <svg
-                                  class="icon-first"
-                                  xmlns="http://www.w3.org/2000/svg"
-                                  width="12"
-                                  height="10"
-                                  viewBox="0 0 12 10"
-                                  fill="none"
-                                >
-                                  <path
-                                    fill-rule="evenodd"
-                                    clip-rule="evenodd"
-                                    d="M0 5C0 4.60551 0.319797 4.28571 0.714286 4.28571L8.98985 4.28571L5.92349 1.21936C5.64455 0.940417 5.64455 0.488155 5.92349 0.209209C6.20244 -0.0697365 6.6547 -0.0697365 6.93365 0.209209L11.2194 4.49492C11.4983 4.77387 11.4983 5.22613 11.2194 5.50508L6.93365 9.79079C6.6547 10.0697 6.20244 10.0697 5.92349 9.79079C5.64455 9.51184 5.64455 9.05958 5.92349 8.78064L8.98985 5.71429L0.714286 5.71429C0.319797 5.71429 0 5.39449 0 5Z"
-                                    fill="#616161"
-                                  ></path>
-                                </svg>
-                                <svg
-                                  class="icon-second"
-                                  xmlns="http://www.w3.org/2000/svg"
-                                  width="12"
-                                  height="10"
-                                  viewBox="0 0 12 10"
-                                  fill="none"
-                                >
-                                  <path
-                                    fill-rule="evenodd"
-                                    clip-rule="evenodd"
-                                    d="M0 5C0 4.60551 0.319797 4.28571 0.714286 4.28571L8.98985 4.28571L5.92349 1.21936C5.64455 0.940417 5.64455 0.488155 5.92349 0.209209C6.20244 -0.0697365 6.6547 -0.0697365 6.93365 0.209209L11.2194 4.49492C11.4983 4.77387 11.4983 5.22613 11.2194 5.50508L6.93365 9.79079C6.6547 10.0697 6.20244 10.0697 5.92349 9.79079C5.64455 9.51184 5.64455 9.05958 5.92349 8.78064L8.98985 5.71429L0.714286 5.71429C0.319797 5.71429 0 5.39449 0 5Z"
-                                    fill="#616161"
-                                  ></path>
-                                </svg>
-                              </span>
-                            </a>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                    <div class="swiper-slide">
-                      <div class="rs-services-item">
-                        <div class="rs-services-thumb">
-                          <a href="services.html"
-                            ><img
-                              src="assets/images/services/service1.jpg"
-                              alt="image"
-                          /></a>
-                        </div>
-                        <div class="rs-services-content">
-                          <h5 class="rs-services-title">
-                            <a href="services.html">AC & Refrigeration</a>
-                          </h5>
-                          <p class="descrip">
-                            Service and repair of HVAC, chillers, and provision
-                            refrigeration. Energy-efficient retrofits to cut
-                            running costs. Compliance with refrigerant handling
-                            standards.
-                          </p>
-                          <div class="rs-services-number"></div>
-                          <div class="rs-services-btn-wrapper">
-                            <div class="rs-services-text-btn underline">
-                              <a class="rs-text-btn" href="services.html"
-                                >View Details</a
-                              >
-                            </div>
-                            <a
-                              class="rs-square-btn has-icon has-light-bg"
-                              href="services.html"
-                            >
-                              <span class="icon-box">
-                                <svg
-                                  class="icon-first"
-                                  xmlns="http://www.w3.org/2000/svg"
-                                  width="12"
-                                  height="10"
-                                  viewBox="0 0 12 10"
-                                  fill="none"
-                                >
-                                  <path
-                                    fill-rule="evenodd"
-                                    clip-rule="evenodd"
-                                    d="M0 5C0 4.60551 0.319797 4.28571 0.714286 4.28571L8.98985 4.28571L5.92349 1.21936C5.64455 0.940417 5.64455 0.488155 5.92349 0.209209C6.20244 -0.0697365 6.6547 -0.0697365 6.93365 0.209209L11.2194 4.49492C11.4983 4.77387 11.4983 5.22613 11.2194 5.50508L6.93365 9.79079C6.6547 10.0697 6.20244 10.0697 5.92349 9.79079C5.64455 9.51184 5.64455 9.05958 5.92349 8.78064L8.98985 5.71429L0.714286 5.71429C0.319797 5.71429 0 5.39449 0 5Z"
-                                    fill="#616161"
-                                  ></path>
-                                </svg>
-                                <svg
-                                  class="icon-second"
-                                  xmlns="http://www.w3.org/2000/svg"
-                                  width="12"
-                                  height="10"
-                                  viewBox="0 0 12 10"
-                                  fill="none"
-                                >
-                                  <path
-                                    fill-rule="evenodd"
-                                    clip-rule="evenodd"
-                                    d="M0 5C0 4.60551 0.319797 4.28571 0.714286 4.28571L8.98985 4.28571L5.92349 1.21936C5.64455 0.940417 5.64455 0.488155 5.92349 0.209209C6.20244 -0.0697365 6.6547 -0.0697365 6.93365 0.209209L11.2194 4.49492C11.4983 4.77387 11.4983 5.22613 11.2194 5.50508L6.93365 9.79079C6.6547 10.0697 6.20244 10.0697 5.92349 9.79079C5.64455 9.51184 5.64455 9.05958 5.92349 8.78064L8.98985 5.71429L0.714286 5.71429C0.319797 5.71429 0 5.39449 0 5Z"
-                                    fill="#616161"
-                                  ></path>
-                                </svg>
-                              </span>
-                            </a>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                    <div class="swiper-slide">
-                      <div class="rs-services-item">
-                        <div class="rs-services-thumb">
-                          <a href="services.html"
-                            ><img
-                              src="assets/images/services/service1.jpg"
-                              alt="image"
-                          /></a>
-                        </div>
-                        <div class="rs-services-content">
-                          <h5 class="rs-services-title">
-                            <a href="services.html">Instrumentation</a>
-                          </h5>
-                          <p class="descrip">
-                            Calibration and repair of sensors, gauges, and
-                            flowmeters for accurate performance. Work covers
-                            propulsion, navigation, and safety systems.
-                          </p>
-                          <div class="rs-services-number"></div>
-                          <div class="rs-services-btn-wrapper">
-                            <div class="rs-services-text-btn underline">
-                              <a class="rs-text-btn" href="services.html"
-                                >View Details</a
-                              >
-                            </div>
-                            <a
-                              class="rs-square-btn has-icon has-light-bg"
-                              href="services.html"
-                            >
-                              <span class="icon-box">
-                                <svg
-                                  class="icon-first"
-                                  xmlns="http://www.w3.org/2000/svg"
-                                  width="12"
-                                  height="10"
-                                  viewBox="0 0 12 10"
-                                  fill="none"
-                                >
-                                  <path
-                                    fill-rule="evenodd"
-                                    clip-rule="evenodd"
-                                    d="M0 5C0 4.60551 0.319797 4.28571 0.714286 4.28571L8.98985 4.28571L5.92349 1.21936C5.64455 0.940417 5.64455 0.488155 5.92349 0.209209C6.20244 -0.0697365 6.6547 -0.0697365 6.93365 0.209209L11.2194 4.49492C11.4983 4.77387 11.4983 5.22613 11.2194 5.50508L6.93365 9.79079C6.6547 10.0697 6.20244 10.0697 5.92349 9.79079C5.64455 9.51184 5.64455 9.05958 5.92349 8.78064L8.98985 5.71429L0.714286 5.71429C0.319797 5.71429 0 5.39449 0 5Z"
-                                    fill="#616161"
-                                  ></path>
-                                </svg>
-                                <svg
-                                  class="icon-second"
-                                  xmlns="http://www.w3.org/2000/svg"
-                                  width="12"
-                                  height="10"
-                                  viewBox="0 0 12 10"
-                                  fill="none"
-                                >
-                                  <path
-                                    fill-rule="evenodd"
-                                    clip-rule="evenodd"
-                                    d="M0 5C0 4.60551 0.319797 4.28571 0.714286 4.28571L8.98985 4.28571L5.92349 1.21936C5.64455 0.940417 5.64455 0.488155 5.92349 0.209209C6.20244 -0.0697365 6.6547 -0.0697365 6.93365 0.209209L11.2194 4.49492C11.4983 4.77387 11.4983 5.22613 11.2194 5.50508L6.93365 9.79079C6.6547 10.0697 6.20244 10.0697 5.92349 9.79079C5.64455 9.51184 5.64455 9.05958 5.92349 8.78064L8.98985 5.71429L0.714286 5.71429C0.319797 5.71429 0 5.39449 0 5Z"
-                                    fill="#616161"
-                                  ></path>
-                                </svg>
-                              </span>
-                            </a>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                    <div class="swiper-slide">
-                      <div class="rs-services-item">
-                        <div class="rs-services-thumb">
-                          <a href="services.html"
-                            ><img
-                              src="assets/images/services/service1.jpg"
-                              alt="image"
-                          /></a>
-                        </div>
-                        <div class="rs-services-content">
-                          <h5 class="rs-services-title">
-                            <a href="services.html">Tank Cleaning</a>
-                          </h5>
-                          <p class="descrip">
-                            Sludge removal, chemical cleaning, and hydroblasting
-                            of fuel, ballast, and cargo tanks. Gas-freeing and
-                            ventilation for safe entry.
-                          </p>
-                          <div class="rs-services-number"></div>
-                          <div class="rs-services-btn-wrapper">
-                            <div class="rs-services-text-btn underline">
-                              <a class="rs-text-btn" href="services.html"
-                                >View Details</a
-                              >
-                            </div>
-                            <a
-                              class="rs-square-btn has-icon has-light-bg"
-                              href="services.html"
-                            >
-                              <span class="icon-box">
-                                <svg
-                                  class="icon-first"
-                                  xmlns="http://www.w3.org/2000/svg"
-                                  width="12"
-                                  height="10"
-                                  viewBox="0 0 12 10"
-                                  fill="none"
-                                >
-                                  <path
-                                    fill-rule="evenodd"
-                                    clip-rule="evenodd"
-                                    d="M0 5C0 4.60551 0.319797 4.28571 0.714286 4.28571L8.98985 4.28571L5.92349 1.21936C5.64455 0.940417 5.64455 0.488155 5.92349 0.209209C6.20244 -0.0697365 6.6547 -0.0697365 6.93365 0.209209L11.2194 4.49492C11.4983 4.77387 11.4983 5.22613 11.2194 5.50508L6.93365 9.79079C6.6547 10.0697 6.20244 10.0697 5.92349 9.79079C5.64455 9.51184 5.64455 9.05958 5.92349 8.78064L8.98985 5.71429L0.714286 5.71429C0.319797 5.71429 0 5.39449 0 5Z"
-                                    fill="#616161"
-                                  ></path>
-                                </svg>
-                                <svg
-                                  class="icon-second"
-                                  xmlns="http://www.w3.org/2000/svg"
-                                  width="12"
-                                  height="10"
-                                  viewBox="0 0 12 10"
-                                  fill="none"
-                                >
-                                  <path
-                                    fill-rule="evenodd"
-                                    clip-rule="evenodd"
-                                    d="M0 5C0 4.60551 0.319797 4.28571 0.714286 4.28571L8.98985 4.28571L5.92349 1.21936C5.64455 0.940417 5.64455 0.488155 5.92349 0.209209C6.20244 -0.0697365 6.6547 -0.0697365 6.93365 0.209209L11.2194 4.49492C11.4983 4.77387 11.4983 5.22613 11.2194 5.50508L6.93365 9.79079C6.6547 10.0697 6.20244 10.0697 5.92349 9.79079C5.64455 9.51184 5.64455 9.05958 5.92349 8.78064L8.98985 5.71429L0.714286 5.71429C0.319797 5.71429 0 5.39449 0 5Z"
-                                    fill="#616161"
-                                  ></path>
-                                </svg>
-                              </span>
-                            </a>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                    <div class="swiper-slide">
-                      <div class="rs-services-item">
-                        <div class="rs-services-thumb">
-                          <a href="services.html"
-                            ><img
-                              src="assets/images/services/service1.jpg"
-                              alt="image"
-                          /></a>
-                        </div>
-                        <div class="rs-services-content">
-                          <h5 class="rs-services-title">
-                            <a href="services.html">Fire & Safety Systems</a>
-                          </h5>
-                          <p class="descrip">
-                            Inspection, testing, and maintenance of fire pumps,
-                            detection systems, alarms, and sprinklers. CO₂,
-                            foam, and dry powder system servicing.
-                          </p>
-                          <div class="rs-services-number"></div>
-                          <div class="rs-services-btn-wrapper">
-                            <div class="rs-services-text-btn underline">
-                              <a class="rs-text-btn" href="services.html"
-                                >View Details</a
-                              >
-                            </div>
-                            <a
-                              class="rs-square-btn has-icon has-light-bg"
-                              href="services.html"
-                            >
-                              <span class="icon-box">
-                                <svg
-                                  class="icon-first"
-                                  xmlns="http://www.w3.org/2000/svg"
-                                  width="12"
-                                  height="10"
-                                  viewBox="0 0 12 10"
-                                  fill="none"
-                                >
-                                  <path
-                                    fill-rule="evenodd"
-                                    clip-rule="evenodd"
-                                    d="M0 5C0 4.60551 0.319797 4.28571 0.714286 4.28571L8.98985 4.28571L5.92349 1.21936C5.64455 0.940417 5.64455 0.488155 5.92349 0.209209C6.20244 -0.0697365 6.6547 -0.0697365 6.93365 0.209209L11.2194 4.49492C11.4983 4.77387 11.4983 5.22613 11.2194 5.50508L6.93365 9.79079C6.6547 10.0697 6.20244 10.0697 5.92349 9.79079C5.64455 9.51184 5.64455 9.05958 5.92349 8.78064L8.98985 5.71429L0.714286 5.71429C0.319797 5.71429 0 5.39449 0 5Z"
-                                    fill="#616161"
-                                  ></path>
-                                </svg>
-                                <svg
-                                  class="icon-second"
-                                  xmlns="http://www.w3.org/2000/svg"
-                                  width="12"
-                                  height="10"
-                                  viewBox="0 0 12 10"
-                                  fill="none"
-                                >
-                                  <path
-                                    fill-rule="evenodd"
-                                    clip-rule="evenodd"
-                                    d="M0 5C0 4.60551 0.319797 4.28571 0.714286 4.28571L8.98985 4.28571L5.92349 1.21936C5.64455 0.940417 5.64455 0.488155 5.92349 0.209209C6.20244 -0.0697365 6.6547 -0.0697365 6.93365 0.209209L11.2194 4.49492C11.4983 4.77387 11.4983 5.22613 11.2194 5.50508L6.93365 9.79079C6.6547 10.0697 6.20244 10.0697 5.92349 9.79079C5.64455 9.51184 5.64455 9.05958 5.92349 8.78064L8.98985 5.71429L0.714286 5.71429C0.319797 5.71429 0 5.39449 0 5Z"
-                                    fill="#616161"
-                                  ></path>
-                                </svg>
-                              </span>
-                            </a>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                    <div class="swiper-slide">
-                      <div class="rs-services-item">
-                        <div class="rs-services-thumb">
-                          <a href="services.html"
-                            ><img
-                              src="assets/images/services/service1.jpg"
-                              alt="image"
-                          /></a>
-                        </div>
-                        <div class="rs-services-content">
-                          <h5 class="rs-services-title">
-                            <a href="services.html">Lifeboats & Davits</a>
-                          </h5>
-                          <p class="descrip">
-                            Annual and 5-year inspections, load testing, and
-                            servicing of lifeboats, rescue boats, and davits.
-                            Release gear overhauls for SOLAS compliance.
-                          </p>
-                          <div class="rs-services-number"></div>
-                          <div class="rs-services-btn-wrapper">
-                            <div class="rs-services-text-btn underline">
-                              <a class="rs-text-btn" href="services.html"
-                                >View Details</a
-                              >
-                            </div>
-                            <a
-                              class="rs-square-btn has-icon has-light-bg"
-                              href="services.html"
-                            >
-                              <span class="icon-box">
-                                <svg
-                                  class="icon-first"
-                                  xmlns="http://www.w3.org/2000/svg"
-                                  width="12"
-                                  height="10"
-                                  viewBox="0 0 12 10"
-                                  fill="none"
-                                >
-                                  <path
-                                    fill-rule="evenodd"
-                                    clip-rule="evenodd"
-                                    d="M0 5C0 4.60551 0.319797 4.28571 0.714286 4.28571L8.98985 4.28571L5.92349 1.21936C5.64455 0.940417 5.64455 0.488155 5.92349 0.209209C6.20244 -0.0697365 6.6547 -0.0697365 6.93365 0.209209L11.2194 4.49492C11.4983 4.77387 11.4983 5.22613 11.2194 5.50508L6.93365 9.79079C6.6547 10.0697 6.20244 10.0697 5.92349 9.79079C5.64455 9.51184 5.64455 9.05958 5.92349 8.78064L8.98985 5.71429L0.714286 5.71429C0.319797 5.71429 0 5.39449 0 5Z"
-                                    fill="#616161"
-                                  ></path>
-                                </svg>
-                                <svg
-                                  class="icon-second"
-                                  xmlns="http://www.w3.org/2000/svg"
-                                  width="12"
-                                  height="10"
-                                  viewBox="0 0 12 10"
-                                  fill="none"
-                                >
-                                  <path
-                                    fill-rule="evenodd"
-                                    clip-rule="evenodd"
-                                    d="M0 5C0 4.60551 0.319797 4.28571 0.714286 4.28571L8.98985 4.28571L5.92349 1.21936C5.64455 0.940417 5.64455 0.488155 5.92349 0.209209C6.20244 -0.0697365 6.6547 -0.0697365 6.93365 0.209209L11.2194 4.49492C11.4983 4.77387 11.4983 5.22613 11.2194 5.50508L6.93365 9.79079C6.6547 10.0697 6.20244 10.0697 5.92349 9.79079C5.64455 9.51184 5.64455 9.05958 5.92349 8.78064L8.98985 5.71429L0.714286 5.71429C0.319797 5.71429 0 5.39449 0 5Z"
-                                    fill="#616161"
-                                  ></path>
-                                </svg>
-                              </span>
-                            </a>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                    <div class="swiper-slide">
-                      <div class="rs-services-item">
-                        <div class="rs-services-thumb">
-                          <a href="services.html"
-                            ><img
-                              src="assets/images/services/service1.jpg"
-                              alt="image"
-                          /></a>
-                        </div>
-                        <div class="rs-services-content">
-                          <h5 class="rs-services-title">
-                            <a href="services.html"
-                              >Valves & Mechanical Seals</a
-                            >
-                          </h5>
-                          <p class="descrip">
-                            Supply, overhaul, and pressure testing of all marine
-                            valve types. Replacement and lapping for leak-proof
-                            operation. Mechanical seal refurbishment to OEM
-                            standards.
-                          </p>
-                          <div class="rs-services-number"></div>
-                          <div class="rs-services-btn-wrapper">
-                            <div class="rs-services-text-btn underline">
-                              <a class="rs-text-btn" href="services.html"
-                                >View Details</a
-                              >
-                            </div>
-                            <a
-                              class="rs-square-btn has-icon has-light-bg"
-                              href="services.html"
-                            >
-                              <span class="icon-box">
-                                <svg
-                                  class="icon-first"
-                                  xmlns="http://www.w3.org/2000/svg"
-                                  width="12"
-                                  height="10"
-                                  viewBox="0 0 12 10"
-                                  fill="none"
-                                >
-                                  <path
-                                    fill-rule="evenodd"
-                                    clip-rule="evenodd"
-                                    d="M0 5C0 4.60551 0.319797 4.28571 0.714286 4.28571L8.98985 4.28571L5.92349 1.21936C5.64455 0.940417 5.64455 0.488155 5.92349 0.209209C6.20244 -0.0697365 6.6547 -0.0697365 6.93365 0.209209L11.2194 4.49492C11.4983 4.77387 11.4983 5.22613 11.2194 5.50508L6.93365 9.79079C6.6547 10.0697 6.20244 10.0697 5.92349 9.79079C5.64455 9.51184 5.64455 9.05958 5.92349 8.78064L8.98985 5.71429L0.714286 5.71429C0.319797 5.71429 0 5.39449 0 5Z"
-                                    fill="#616161"
-                                  ></path>
-                                </svg>
-                                <svg
-                                  class="icon-second"
-                                  xmlns="http://www.w3.org/2000/svg"
-                                  width="12"
-                                  height="10"
-                                  viewBox="0 0 12 10"
-                                  fill="none"
-                                >
-                                  <path
-                                    fill-rule="evenodd"
-                                    clip-rule="evenodd"
-                                    d="M0 5C0 4.60551 0.319797 4.28571 0.714286 4.28571L8.98985 4.28571L5.92349 1.21936C5.64455 0.940417 5.64455 0.488155 5.92349 0.209209C6.20244 -0.0697365 6.6547 -0.0697365 6.93365 0.209209L11.2194 4.49492C11.4983 4.77387 11.4983 5.22613 11.2194 5.50508L6.93365 9.79079C6.6547 10.0697 6.20244 10.0697 5.92349 9.79079C5.64455 9.51184 5.64455 9.05958 5.92349 8.78064L8.98985 5.71429L0.714286 5.71429C0.319797 5.71429 0 5.39449 0 5Z"
-                                    fill="#616161"
-                                  ></path>
-                                </svg>
-                              </span>
-                            </a>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                    <div class="swiper-slide">
-                      <div class="rs-services-item">
-                        <div class="rs-services-thumb">
-                          <a href="services.html"
-                            ><img
-                              src="assets/images/services/service1.jpg"
-                              alt="image"
-                          /></a>
-                        </div>
-                        <div class="rs-services-content">
-                          <h5 class="rs-services-title">
-                            <a href="services.html">Boiler Repair</a>
-                          </h5>
-                          <p class="descrip">
-                            Marine boiler inspection, retubing, refractory
-                            renewal, and combustion system servicing. Pressure
-                            testing and class survey preparation.
-                          </p>
-                          <div class="rs-services-number"></div>
-                          <div class="rs-services-btn-wrapper">
-                            <div class="rs-services-text-btn underline">
-                              <a class="rs-text-btn" href="services.html"
-                                >View Details</a
-                              >
-                            </div>
-                            <a
-                              class="rs-square-btn has-icon has-light-bg"
-                              href="services.html"
-                            >
-                              <span class="icon-box">
-                                <svg
-                                  class="icon-first"
-                                  xmlns="http://www.w3.org/2000/svg"
-                                  width="12"
-                                  height="10"
-                                  viewBox="0 0 12 10"
-                                  fill="none"
-                                >
-                                  <path
-                                    fill-rule="evenodd"
-                                    clip-rule="evenodd"
-                                    d="M0 5C0 4.60551 0.319797 4.28571 0.714286 4.28571L8.98985 4.28571L5.92349 1.21936C5.64455 0.940417 5.64455 0.488155 5.92349 0.209209C6.20244 -0.0697365 6.6547 -0.0697365 6.93365 0.209209L11.2194 4.49492C11.4983 4.77387 11.4983 5.22613 11.2194 5.50508L6.93365 9.79079C6.6547 10.0697 6.20244 10.0697 5.92349 9.79079C5.64455 9.51184 5.64455 9.05958 5.92349 8.78064L8.98985 5.71429L0.714286 5.71429C0.319797 5.71429 0 5.39449 0 5Z"
-                                    fill="#616161"
-                                  ></path>
-                                </svg>
-                                <svg
-                                  class="icon-second"
-                                  xmlns="http://www.w3.org/2000/svg"
-                                  width="12"
-                                  height="10"
-                                  viewBox="0 0 12 10"
-                                  fill="none"
-                                >
-                                  <path
-                                    fill-rule="evenodd"
-                                    clip-rule="evenodd"
-                                    d="M0 5C0 4.60551 0.319797 4.28571 0.714286 4.28571L8.98985 4.28571L5.92349 1.21936C5.64455 0.940417 5.64455 0.488155 5.92349 0.209209C6.20244 -0.0697365 6.6547 -0.0697365 6.93365 0.209209L11.2194 4.49492C11.4983 4.77387 11.4983 5.22613 11.2194 5.50508L6.93365 9.79079C6.6547 10.0697 6.20244 10.0697 5.92349 9.79079C5.64455 9.51184 5.64455 9.05958 5.92349 8.78064L8.98985 5.71429L0.714286 5.71429C0.319797 5.71429 0 5.39449 0 5Z"
-                                    fill="#616161"
-                                  ></path>
-                                </svg>
-                              </span>
-                            </a>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
+                  Comprehensive Marine & Industrial Solutions
+                </h2>
+              </div>
+            </div>
+            <div class="col-xl-6 col-lg-6 col-md-5">
+              <div class="rs-services-btn">
+                <a
+                  class="rs-btn has-theme-light-blue has-icon has-bg"
+                  href="services.html"
+                  >More Services
+                  <span class="icon-box">
+                    <svg
+                      class="icon-first"
+                      xmlns="http://www.w3.org/2000/svg"
+                      viewBox="0 0 32 32"
+                    >
+                      <path
+                        d="M31.71,15.29l-10-10L20.29,6.71,28.59,15H0v2H28.59l-8.29,8.29,1.41,1.41,10-10A1,1,0,0,0,31.71,15.29Z"
+                      ></path>
+                    </svg>
+                    <svg
+                      class="icon-second"
+                      xmlns="http://www.w3.org/2000/svg"
+                      viewBox="0 0 32 32"
+                    >
+                      <path
+                        d="M31.71,15.29l-10-10L20.29,6.71,28.59,15H0v2H28.59l-8.29,8.29,1.41,1.41,10-10A1,1,0,0,0,31.71,15.29Z"
+                      ></path>
+                    </svg>
+                  </span>
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class="row g-5 process-counts">
+            <div class="col-xl-3 col-lg-4 col-md-6 col-sm-6">
+              <div
+                class="rs-services-item wow fadeInUp"
+                data-wow-delay=".3s"
+                data-wow-duration="1s"
+              >
+                <div
+                  class="rs-services-bg-thumb"
+                  data-background="assets/images/shape/service-shape.png"
+                ></div>
+                <h4 class="rs-services-title underline has-theme-blue">
+                  <a href="services-details.html?service=ship-repairs">
+                    Ship <br />Repairs
+                  </a>
+                </h4>
+                <p class="descrip">
+                  End-to-end marine services covering maintenance, overhauls,
+                  and emergency support worldwide.
+                </p>
+                <div class="rs-services-icon">
+                  <a
+                    class="rs-btn has-icon has-transparent-btn"
+                    href="services-details.html?service=ship-repairs"
+                  >
+                    <span class="icon-box">
+                      <svg
+                        class="icon-first"
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="26"
+                        height="12"
+                        viewBox="0 0 26 12"
+                        fill="none"
+                      >
+                        <path
+                          opacity="0.6"
+                          d="M25.5303 6.53033C25.8232 6.23743 25.8232 5.76256 25.5303 5.46967L20.7574 0.696697C20.4645 0.403804 19.9896 0.403804 19.6967 0.696697C19.4038 0.989591 19.4038 1.46446 19.6967 1.75736L23.9393 6L19.6967 10.2426C19.4038 10.5355 19.4038 11.0104 19.6967 11.3033C19.9896 11.5962 20.4645 11.5962 20.7574 11.3033L25.5303 6.53033ZM6.55671e-08 6.75L25 6.75L25 5.25L-6.55671e-08 5.25L6.55671e-08 6.75Z"
+                          fill="#616161"
+                        ></path>
+                      </svg>
+                      <svg
+                        class="icon-second"
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="26"
+                        height="12"
+                        viewBox="0 0 26 12"
+                        fill="none"
+                      >
+                        <path
+                          opacity="0.6"
+                          d="M25.5303 6.53033C25.8232 6.23743 25.8232 5.76256 25.5303 5.46967L20.7574 0.696697C20.4645 0.403804 19.9896 0.403804 19.6967 0.696697C19.4038 0.989591 19.4038 1.46446 19.6967 1.75736L23.9393 6L19.6967 10.2426C19.4038 10.5355 19.4038 11.0104 19.6967 11.3033C19.9896 11.5962 20.4645 11.5962 20.7574 11.3033L25.5303 6.53033ZM6.55671e-08 6.75L25 6.75L25 5.25L-6.55671e-08 5.25L6.55671e-08 6.75Z"
+                          fill="#616161"
+                        ></path>
+                      </svg>
+                    </span>
+                  </a>
                 </div>
+                <div class="rs-services-thumb">
+                  <img src="assets/images/website/service1.jpg" alt="image" />
+                </div>
+                <div class="rs-services-number"></div>
+              </div>
+            </div>
+            <div class="col-xl-3 col-lg-4 col-md-6 col-sm-6">
+              <div
+                class="rs-services-item wow fadeInUp"
+                data-wow-delay=".5s"
+                data-wow-duration="1s"
+              >
+                <div
+                  class="rs-services-bg-thumb"
+                  data-background="assets/images/shape/service-shape.png"
+                ></div>
+                <h4 class="rs-services-title underline has-theme-blue">
+                  <a href="services-details.html?service=tug-barge-repairs">
+                    Tug & Barge <br />Repairs
+                  </a>
+                </h4>
+                <p class="descrip">
+                  Specialized construction and repair of tugs and barges with
+                  durable, efficient solutions.
+                </p>
+                <div class="rs-services-icon">
+                  <a
+                    class="rs-btn has-icon has-transparent-btn"
+                    href="services-details.html?service=tug-barge-repairs"
+                  >
+                    <span class="icon-box">
+                      <svg
+                        class="icon-first"
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="26"
+                        height="12"
+                        viewBox="0 0 26 12"
+                        fill="none"
+                      >
+                        <path
+                          opacity="0.6"
+                          d="M25.5303 6.53033C25.8232 6.23743 25.8232 5.76256 25.5303 5.46967L20.7574 0.696697C20.4645 0.403804 19.9896 0.403804 19.6967 0.696697C19.4038 0.989591 19.4038 1.46446 19.6967 1.75736L23.9393 6L19.6967 10.2426C19.4038 10.5355 19.4038 11.0104 19.6967 11.3033C19.9896 11.5962 20.4645 11.5962 20.7574 11.3033L25.5303 6.53033ZM6.55671e-08 6.75L25 6.75L25 5.25L-6.55671e-08 5.25L6.55671e-08 6.75Z"
+                          fill="#616161"
+                        ></path>
+                      </svg>
+                      <svg
+                        class="icon-second"
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="26"
+                        height="12"
+                        viewBox="0 0 26 12"
+                        fill="none"
+                      >
+                        <path
+                          opacity="0.6"
+                          d="M25.5303 6.53033C25.8232 6.23743 25.8232 5.76256 25.5303 5.46967L20.7574 0.696697C20.4645 0.403804 19.9896 0.403804 19.6967 0.696697C19.4038 0.989591 19.4038 1.46446 19.6967 1.75736L23.9393 6L19.6967 10.2426C19.4038 10.5355 19.4038 11.0104 19.6967 11.3033C19.9896 11.5962 20.4645 11.5962 20.7574 11.3033L25.5303 6.53033ZM6.55671e-08 6.75L25 6.75L25 5.25L-6.55671e-08 5.25L6.55671e-08 6.75Z"
+                          fill="#616161"
+                        ></path>
+                      </svg>
+                    </span>
+                  </a>
+                </div>
+                <div class="rs-services-thumb">
+                  <img src="assets/images/website/service2.jpg" alt="image" />
+                </div>
+                <div class="rs-services-number"></div>
+              </div>
+            </div>
+            <div class="col-xl-3 col-lg-4 col-md-6 col-sm-6">
+              <div
+                class="rs-services-item wow fadeInUp"
+                data-wow-delay=".7s"
+                data-wow-duration="1s"
+              >
+                <div
+                  class="rs-services-bg-thumb"
+                  data-background="assets/images/shape/service-shape.png"
+                ></div>
+                <h4 class="rs-services-title underline has-theme-blue">
+                  <a href="services-details.html?service=fabrication-erection">
+                    Fabrication & <br />Erection
+                  </a>
+                </h4>
+                <p class="descrip">
+                  Expertise in heavy and light fabrication tailored to diverse
+                  project-based requirements.
+                </p>
+                <div class="rs-services-icon">
+                  <a
+                    class="rs-btn has-icon has-transparent-btn"
+                    href="services-details.html?service=fabrication-erection"
+                  >
+                    <span class="icon-box">
+                      <svg
+                        class="icon-first"
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="26"
+                        height="12"
+                        viewBox="0 0 26 12"
+                        fill="none"
+                      >
+                        <path
+                          opacity="0.6"
+                          d="M25.5303 6.53033C25.8232 6.23743 25.8232 5.76256 25.5303 5.46967L20.7574 0.696697C20.4645 0.403804 19.9896 0.403804 19.6967 0.696697C19.4038 0.989591 19.4038 1.46446 19.6967 1.75736L23.9393 6L19.6967 10.2426C19.4038 10.5355 19.4038 11.0104 19.6967 11.3033C19.9896 11.5962 20.4645 11.5962 20.7574 11.3033L25.5303 6.53033ZM6.55671e-08 6.75L25 6.75L25 5.25L-6.55671e-08 5.25L6.55671e-08 6.75Z"
+                          fill="#616161"
+                        ></path>
+                      </svg>
+                      <svg
+                        class="icon-second"
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="26"
+                        height="12"
+                        viewBox="0 0 26 12"
+                        fill="none"
+                      >
+                        <path
+                          opacity="0.6"
+                          d="M25.5303 6.53033C25.8232 6.23743 25.8232 5.76256 25.5303 5.46967L20.7574 0.696697C20.4645 0.403804 19.9896 0.403804 19.6967 0.696697C19.4038 0.989591 19.4038 1.46446 19.6967 1.75736L23.9393 6L19.6967 10.2426C19.4038 10.5355 19.4038 11.0104 19.6967 11.3033C19.9896 11.5962 20.4645 11.5962 20.7574 11.3033L25.5303 6.53033ZM6.55671e-08 6.75L25 6.75L25 5.25L-6.55671e-08 5.25L6.55671e-08 6.75Z"
+                          fill="#616161"
+                        ></path>
+                      </svg>
+                    </span>
+                  </a>
+                </div>
+                <div class="rs-services-thumb">
+                  <img src="assets/images/website/service3.jpg" alt="image" />
+                </div>
+                <div class="rs-services-number"></div>
+              </div>
+            </div>
+            <div class="col-xl-3 col-lg-4 col-md-6 col-sm-6">
+              <div
+                class="rs-services-item wow fadeInUp"
+                data-wow-delay=".9s"
+                data-wow-duration="1s"
+              >
+                <div
+                  class="rs-services-bg-thumb"
+                  data-background="assets/images/shape/service-shape.png"
+                ></div>
+                <h4 class="rs-services-title underline has-theme-blue">
+                  <a href="services-details.html?service=industrial-jobs">
+                    Industrial<br />Jobs
+                  </a>
+                </h4>
+                <p class="descrip">
+                  Structural maintenance and repair works for industrial plants
+                  ensuring safety and efficiency.
+                </p>
+                <div class="rs-services-icon">
+                  <a
+                    class="rs-btn has-icon has-transparent-btn"
+                    href="services-details.html?service=industrial-jobs"
+                  >
+                    <span class="icon-box">
+                      <svg
+                        class="icon-first"
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="26"
+                        height="12"
+                        viewBox="0 0 26 12"
+                        fill="none"
+                      >
+                        <path
+                          opacity="0.6"
+                          d="M25.5303 6.53033C25.8232 6.23743 25.8232 5.76256 25.5303 5.46967L20.7574 0.696697C20.4645 0.403804 19.9896 0.403804 19.6967 0.696697C19.4038 0.989591 19.4038 1.46446 19.6967 1.75736L23.9393 6L19.6967 10.2426C19.4038 10.5355 19.4038 11.0104 19.6967 11.3033C19.9896 11.5962 20.4645 11.5962 20.7574 11.3033L25.5303 6.53033ZM6.55671e-08 6.75L25 6.75L25 5.25L-6.55671e-08 5.25L6.55671e-08 6.75Z"
+                          fill="#616161"
+                        ></path>
+                      </svg>
+                      <svg
+                        class="icon-second"
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="26"
+                        height="12"
+                        viewBox="0 0 26 12"
+                        fill="none"
+                      >
+                        <path
+                          opacity="0.6"
+                          d="M25.5303 6.53033C25.8232 6.23743 25.8232 5.76256 25.5303 5.46967L20.7574 0.696697C20.4645 0.403804 19.9896 0.403804 19.6967 0.696697C19.4038 0.989591 19.4038 1.46446 19.6967 1.75736L23.9393 6L19.6967 10.2426C19.4038 10.5355 19.4038 11.0104 19.6967 11.3033C19.9896 11.5962 20.4645 11.5962 20.7574 11.3033L25.5303 6.53033ZM6.55671e-08 6.75L25 6.75L25 5.25L-6.55671e-08 5.25L6.55671e-08 6.75Z"
+                          fill="#616161"
+                        ></path>
+                      </svg>
+                    </span>
+                  </a>
+                </div>
+                <div class="rs-services-thumb">
+                  <img src="assets/images/website/service4.jpg" alt="image" />
+                </div>
+                <div class="rs-services-number"></div>
               </div>
             </div>
           </div>
@@ -2386,33 +682,118 @@
       </section>
       <!-- services area end -->
 
-      <!-- work process area end -->
+      <br />
+      <br />
+      <br />
+      <br />
+
+      <!-- cta area start -->
+      <section class="rs-cta-area rs-cta-three">
+        <div class="container has-large">
+          <div class="rs-cta-wrapper">
+            <div
+              class="rs-cta-bg-thumb"
+              data-background="assets/images/bg/cta-bg-03.png"
+            ></div>
+            <div class="row align-items-center g-5">
+              <div class="col-xxl-7 col-xl-6 col-lg-6">
+                <div class="rs-cta-content">
+                  <div class="rs-cta-icon">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="80"
+                      height="80"
+                      viewBox="0 0 80 80"
+                      fill="none"
+                    >
+                      <path
+                        d="M1.57485 80H78.4254C78.843 80 79.2435 79.8316 79.5388 79.5319C79.8341 79.2322 80 78.8258 80 78.4019V33.4824C79.9921 33.2159 79.9268 32.9543 79.8087 32.7161C79.6906 32.4778 79.5224 32.2688 79.3162 32.1035L75.1412 28.4508V7.54803C75.1341 7.12896 74.9651 6.72949 74.6705 6.43569C74.376 6.14189 73.9795 5.97729 73.5666 5.97735H49.0924L43.8917 1.41143C42.7959 0.498805 41.4222 0 40.0046 0C38.5871 0 37.2134 0.498805 36.1175 1.41143L30.9078 5.97735H6.43368C6.0207 5.97729 5.62423 6.14189 5.32969 6.43569C5.03516 6.72949 4.86614 7.12896 4.85906 7.54803V28.4965L0.729053 32.067C0.500819 32.2225 0.314558 32.4334 0.187254 32.6806C0.05995 32.9279 -0.00434623 33.2035 0.000228081 33.4824V78.4019C0.000228081 78.8258 0.166125 79.2322 0.461424 79.5319C0.756723 79.8316 1.15723 80 1.57485 80ZM25.0142 55.828L3.17646 74.8223V36.9343L25.0142 55.828ZM76.8148 36.8886V74.9318L54.95 55.8372L76.8148 36.8886ZM51.9627 57.4626L74.1334 76.8039H5.74985L27.9565 57.4626H51.9627ZM75.978 33.3729L75.1412 34.0943V32.6971L75.978 33.3729ZM38.1601 3.87703C38.6888 3.46384 39.3373 3.23977 40.0046 3.23977C40.6719 3.23977 41.3205 3.46384 41.8492 3.87703L44.2426 5.97735H35.7666L38.1601 3.87703ZM8.0083 9.1461H71.9919V36.8247L51.8908 54.2665H28.0555L7.95432 36.8612C7.99051 36.7305 8.00868 36.5952 8.0083 36.4594V9.1461ZM4.85906 34.1856L3.95928 33.4368L4.85906 32.688V34.1856Z"
+                        fill="white"
+                      ></path>
+                      <path
+                        d="M35.4662 44.5894C39.4438 45.6991 43.6848 45.283 47.3793 43.4206C47.7516 43.228 48.0333 42.8933 48.1624 42.49C48.2915 42.0867 48.2574 41.6478 48.0677 41.27C47.878 40.8922 47.5481 40.6063 47.1507 40.4753C46.7534 40.3443 46.321 40.3789 45.9487 40.5714C42.9985 42.0471 39.6273 42.4096 36.438 41.5942C27.809 38.2428 30.1395 28.9192 30.2115 28.5265C30.9043 25.8783 34.3145 19.1573 41.8187 19.7326C50.2497 20.3992 50.2227 28.2982 50.1327 29.8781C49.9437 33.1655 48.0812 35.6585 46.5875 35.6585H46.5336C46.4124 35.6662 46.291 35.6474 46.1777 35.6033C46.0644 35.5591 45.9617 35.4908 45.8767 35.4028C45.5194 34.7793 45.368 34.0561 45.4448 33.339L46.5066 24.7916C46.5066 24.7186 46.5066 24.6546 46.5066 24.5907C46.5107 24.195 46.3699 23.8118 46.1117 23.5153C45.8534 23.2189 45.4959 23.0302 45.1084 22.9859C44.7209 22.9416 44.331 23.0447 44.0142 23.2754C43.6973 23.5061 43.4761 23.8479 43.3933 24.2346C42.4698 23.4778 41.331 23.0424 40.1451 22.9927H40.0101C36.8069 22.9927 33.1088 25.577 32.4339 30.4625C32.0981 32.1881 32.4385 33.9786 33.3827 35.4536C34.3269 36.9286 35.8007 37.9718 37.4907 38.3615C38.4704 38.5292 39.4738 38.4867 40.4362 38.2366C41.3986 37.9865 42.2987 37.5344 43.0784 36.9096C43.2032 37.113 43.3447 37.3055 43.5013 37.4849C43.8634 37.9079 44.3095 38.2486 44.8103 38.4846C45.3112 38.7207 45.8554 38.8468 46.4076 38.8547C49.8897 39.019 52.994 35.0467 53.2819 30.0607C53.6328 23.7963 50.3036 17.1939 42.0526 16.5456C33.4507 15.8698 28.4299 22.8557 27.1702 27.7138C24.6148 37.5397 31.1292 42.9274 35.4662 44.5894ZM42.3406 32.7181C42.0171 33.553 41.4252 34.2527 40.6609 34.7035C39.8965 35.1544 39.0046 35.33 38.1296 35.2019C37.2263 34.9707 36.449 34.3879 35.9657 33.5796C35.4825 32.7713 35.3321 31.8025 35.5472 30.8826C36.0331 27.4216 38.5075 26.1614 40.0461 26.1614H40.1091C41.5038 26.1614 42.5385 27.8508 42.5655 27.8873C42.658 28.052 42.7801 28.1975 42.9254 28.3165L42.3406 32.7181Z"
+                        fill="white"
+                      ></path>
+                    </svg>
+                  </div>
+                  <div class="rs-section-title-wrapper">
+                    <h2
+                      class="rs-section-title rs-split-text-enable split-in-fade"
+                    >
+                      Sign up to get the latest updates
+                    </h2>
+                    <p class="rs-cta-description">
+                      Stay updated on the latest trends.
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-xxl-5 col-xl-6 col-lg-6">
+                <div class="rs-cta-form">
+                  <form action="#">
+                    <div class="rs-cta-input">
+                      <input type="email" placeholder="Your Email Here..." />
+                      <button type="submit" class="rs-btn has-black has-icon">
+                        Subscribe Now
+                        <span class="icon-box">
+                          <svg
+                            class="icon-first"
+                            xmlns="http://www.w3.org/2000/svg"
+                            viewBox="0 0 32 32"
+                          >
+                            <path
+                              d="M31.71,15.29l-10-10L20.29,6.71,28.59,15H0v2H28.59l-8.29,8.29,1.41,1.41,10-10A1,1,0,0,0,31.71,15.29Z"
+                            ></path>
+                          </svg>
+                          <svg
+                            class="icon-second"
+                            xmlns="http://www.w3.org/2000/svg"
+                            viewBox="0 0 32 32"
+                          >
+                            <path
+                              d="M31.71,15.29l-10-10L20.29,6.71,28.59,15H0v2H28.59l-8.29,8.29,1.41,1.41,10-10A1,1,0,0,0,31.71,15.29Z"
+                            ></path>
+                          </svg>
+                        </span>
+                      </button>
+                    </div>
+                  </form>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- cta area end -->
     </main>
     <!-- Body main wrapper end -->
 
     <!-- footer area start -->
     <footer>
-      <div
-        class="rs-footer-area rs-footer-two has-space has-theme-orange has-bg-thumb"
-      >
+      <div class="rs-footer-area rs-footer-two has-theme-light-blue">
         <div
           class="rs-footer-bg-thumb"
-          data-background="assets/images/bg/footer-bg-06.png"
+          data-background="assets/images/website/bg4.jpg"
         ></div>
-        <div class="rs-footer-top">
-          <div class="container">
+        <div class="container">
+          <div class="rs-footer-top">
             <div class="row g-5">
               <div class="col-xxl-3 col-xl-3 col-lg-3 col-md-4 col-sm-6">
                 <div class="rs-footer-widget footer-2-col-1">
                   <h5 class="rs-footer-widget-title">About Company</h5>
                   <div class="rs-footer-widget-content">
                     <p class="rs-footer-widget-description">
-                      We provide end-to-end solutions in repairs, projects, and retrofit works,  
-                      including dry dock attendance, steel renewal, automation, electrical, and naval architecture.  
-                      Our expertise also covers engine repairs, hydraulics, pneumatics, instrumentation, inspections, cleaning, tank and boiler works, and air conditioning services.
+                      We provide end-to-end solutions in repairs, projects, and
+                      retrofit works, including dry dock attendance, steel
+                      renewal, automation, electrical, and naval architecture.
+                      Our expertise also covers engine repairs, hydraulics,
+                      pneumatics, instrumentation, inspections, cleaning, tank
+                      and boiler works, and air conditioning services.
                     </p>
                     <div class="rs-footer-widget-stroke-text">
-                      <h3 class="rs-footer-stroke-text">Since 1996</h3>
+                      <h3 class="rs-footer-stroke-text has-theme-blue">
+                        Since 1996
+                      </h3>
                     </div>
                   </div>
                 </div>
@@ -2421,7 +802,7 @@
                 <div class="rs-footer-widget footer-2-col-2">
                   <h5 class="rs-footer-widget-title">Useful Links</h5>
                   <div class="rs-footer-widget-content">
-                    <div class="rs-footer-widget-links">
+                    <div class="rs-footer-widget-links has-theme-light-blue">
                       <ul>
                         <li><a href="#">About Us</a></li>
                         <li><a href="#"></a></li>
@@ -2435,30 +816,21 @@
               </div>
               <div class="col-xxl-3 col-xl-3 col-lg-3 col-md-4 col-sm-6">
                 <div class="rs-footer-widget footer-2-col-3">
-                  <h5 class="rs-footer-widget-title">Office Address</h5>
+                  <h5 class="rs-footer-widget-title">India Office Address</h5>
                   <div class="rs-footer-widget-content">
                     <div class="rs-footer-widget-meta">
                       <div class="rs-footer-widget-address">
                         <a target="_blank" href="https://www.google.com/maps"
-                          >1200 Harbor Drive, Atlantic Ship Repairs & Services,
-                          Miami, FL, USA</a
+                          >902 - C, Eternity, Raheja Reflections, Thakur Village, Kandivali East, Mumbai, Maharashtra, India - 400101</a
                         >
                       </div>
                       <h5 class="rs-footer-widget-title">Email Address</h5>
                       <p>Interested in working with us?</p>
                       <div class="rs-footer-widget-email">
-                        <a href="mailto:industrie@gmail.com"
-                          >technical@amrs.com</a
+                        <a href="mailto:info@amrsgroup.com"
+                          >info@amrsgroup.com</a
                         >
-                        <a href="mailto:industrie@gmail.com"
-                          >spares@amrs.com</a
-                        >
-                        <a href="mailto:industrie@gmail.com"
-                          >service@amrs.com</a
-                        >
-                        <a href="mailto:industrie@gmail.com"
-                          >support@amrs.com</a
-                        >
+                        <a href="mailto:support@amrs.com">support@amrs.com</a>
                       </div>
                     </div>
                   </div>
@@ -2471,16 +843,16 @@
                     <div class="rs-footer-widget-contact-info">
                       <div class="rs-footer-widget-number">
                         <span>
-                          <a href="tel:971551579261">+998 765 456 321</a>
+                          <a href="tel:998765456321">+91 996 945 8336</a>
                         </span>
                         <span>
-                          <a href="tel:971551579261">+998 765 456 321</a>
+                          <a href="tel:998765456321">+91 996 945 8336</a>
                         </span>
                       </div>
                     </div>
                     <h5 class="rs-footer-widget-title">Follow Us</h5>
                     <div class="rs-footer-widget-social">
-                      <div class="rs-theme-social">
+                      <div class="rs-theme-social has-theme-light-blue">
                         <a href="#"><i class="ri-twitter-x-line"></i></a>
                         <a href="#"><i class="ri-facebook-fill"></i></a>
                         <a href="#"><i class="ri-linkedin-fill"></i></a>
@@ -2493,16 +865,22 @@
             </div>
           </div>
         </div>
-        <div class="rs-footer-copyright-area rs-copyright-one">
-          <div class="container">
-            <div class="row justify-content-center">
-              <div class="col-xl-12">
-                <div class="rs-footer-copyright has-theme-orange text-center">
-                  <p class="underline">
-                    © <span id="year">2025</span> All Rights Reserved by
-                    <a href="https://rstheme.com/">AMRS</a>
-                  </p>
-                </div>
+      </div>
+      <div
+        class="rs-footer-copyright-area rs-copyright-one has-theme-light-blue"
+      >
+        <div
+          class="rs-copyright-bg-thumb"
+          data-background="assets/images/bg/copy-right-bg-01.png"
+        ></div>
+        <div class="container">
+          <div class="row justify-content-center">
+            <div class="col-xl-12">
+              <div class="rs-footer-copyright has-theme-blue text-center">
+                <p class="underline">
+                  © <span id="year">2025</span> All Rights Reserved by
+                  <a href="https://rstheme.com/">AMRS</a>
+                </p>
               </div>
             </div>
           </div>

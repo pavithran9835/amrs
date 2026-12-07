@@ -104,3 +104,6 @@ Thumbs.db
 *.bak
 *.backup
 *.old
+
+# Local archives
+Archive.zip
